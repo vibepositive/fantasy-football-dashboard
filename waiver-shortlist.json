@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:08:17.576Z",
+  "generated_at": "2026-11-29T10:29:19.388Z",
   "league": {
     "name": "Mettlers ",
     "season": "2026",
@@ -35,8 +35,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 6.45,
-      "adds": 4860,
+      "proj": 6.29,
+      "adds": 5088,
       "value": 156,
       "ecr": 179
     },
@@ -63,8 +63,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.9,
-      "adds": 11388,
+      "proj": 5.78,
+      "adds": 10986,
       "value": 179,
       "ecr": 173.3
     },
@@ -91,8 +91,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 7.69,
-      "adds": 12784,
+      "proj": 7.71,
+      "adds": 13176,
       "value": 499,
       "ecr": 129.6
     },
@@ -106,7 +106,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 17.55,
-      "adds": 21000,
+      "adds": 16264,
       "value": 79,
       "ecr": 208.1
     },
@@ -119,8 +119,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.74,
-      "adds": 7406,
+      "proj": 4.76,
+      "adds": 6713,
       "value": 39,
       "ecr": 237.8
     },
@@ -133,8 +133,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 7.97,
-      "adds": 15660,
+      "proj": 7.98,
+      "adds": 15995,
       "value": 176,
       "ecr": 173.9
     },
@@ -161,8 +161,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 12.61,
-      "adds": 27552,
+      "proj": 12.45,
+      "adds": 21792,
       "value": 702,
       "ecr": 115.1
     },
@@ -189,8 +189,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 8.03,
-      "adds": 10632,
+      "proj": 8,
+      "adds": 10704,
       "value": 373,
       "ecr": 142
     },
@@ -246,7 +246,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.12,
-      "adds": 15993,
+      "adds": 14751,
       "value": 9,
       "ecr": 300.8
     },
@@ -331,7 +331,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 13.87,
+      "proj": 13.96,
       "adds": 0,
       "value": 285,
       "ecr": 153.4
@@ -373,7 +373,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.82,
+      "proj": 4.73,
       "adds": 0,
       "value": 248,
       "ecr": 159.4
@@ -387,8 +387,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 4.85,
-      "adds": 17829,
+      "proj": 4.72,
+      "adds": 23130,
       "value": 156,
       "ecr": 179
     },
@@ -443,7 +443,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.04,
+      "proj": 2.95,
       "adds": 0,
       "value": 127,
       "ecr": 188
@@ -457,7 +457,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 1.63,
+      "proj": 1.64,
       "adds": 0,
       "value": 123,
       "ecr": 189.4
@@ -485,8 +485,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.7,
-      "adds": 3385,
+      "proj": 5.72,
+      "adds": 3755,
       "value": 112,
       "ecr": 193.2
     },
@@ -516,7 +516,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 14.49,
-      "adds": 45084,
+      "adds": 38856,
       "value": 7,
       "ecr": 310.3
     },
@@ -530,7 +530,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 14.33,
-      "adds": 5421,
+      "adds": 4418,
       "value": 2,
       "ecr": 356.3
     },
@@ -543,7 +543,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 13.87,
+      "proj": 13.96,
       "adds": 0,
       "value": 285,
       "ecr": 153.4
@@ -558,7 +558,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 13.72,
-      "adds": 9329,
+      "adds": 7438,
       "value": 1,
       "ecr": 393.3
     },
@@ -585,24 +585,10 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 13.09,
-      "adds": 3000,
+      "proj": 13,
+      "adds": 0,
       "value": 2,
       "ecr": 357.1
-    },
-    {
-      "id": "7527",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "nfl": "SF",
-      "age": 28,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": 12.44,
-      "adds": 18085,
-      "value": 37,
-      "ecr": 240
     },
     {
       "id": "12773",
@@ -614,9 +600,23 @@
       "injury_part": null,
       "depth": 1,
       "proj": 12.33,
-      "adds": 193545,
+      "adds": 155916,
       "value": null,
       "ecr": null
+    },
+    {
+      "id": "7527",
+      "name": "Mac Jones",
+      "pos": "QB",
+      "nfl": "SF",
+      "age": 28,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": 12.14,
+      "adds": 12531,
+      "value": 37,
+      "ecr": 240
     },
     {
       "id": "4972",
@@ -628,7 +628,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 11.97,
-      "adds": 2762,
+      "adds": 0,
       "value": 2,
       "ecr": 363.3
     },
@@ -642,7 +642,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 8.19,
-      "adds": 105914,
+      "adds": 90148,
       "value": 9,
       "ecr": 298.3
     },
@@ -656,7 +656,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.41,
-      "adds": 10390,
+      "adds": 12455,
       "value": 54,
       "ecr": 224.2
     },
@@ -670,7 +670,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.07,
-      "adds": 9000,
+      "adds": 8220,
       "value": 18,
       "ecr": 270.5
     },
@@ -684,7 +684,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 7.02,
-      "adds": 16929,
+      "adds": 17595,
       "value": 18,
       "ecr": 270
     },
@@ -697,8 +697,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 6.93,
-      "adds": 13851,
+      "proj": 6.95,
+      "adds": 12510,
       "value": 5,
       "ecr": 321.8
     },
@@ -712,7 +712,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.91,
-      "adds": 21627,
+      "adds": 23736,
       "value": 17,
       "ecr": 272.3
     }
@@ -728,7 +728,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 12.33,
-      "adds": 193545,
+      "adds": 155916,
       "value": null,
       "ecr": null
     },
@@ -742,7 +742,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 2.43,
-      "adds": 115528,
+      "adds": 103509,
       "value": 22,
       "ecr": 263.3
     },
@@ -756,7 +756,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 8.19,
-      "adds": 105914,
+      "adds": 90148,
       "value": 9,
       "ecr": 298.3
     },
@@ -770,9 +770,23 @@
       "injury_part": null,
       "depth": 1,
       "proj": 14.49,
-      "adds": 45084,
+      "adds": 38856,
       "value": 7,
       "ecr": 310.3
+    },
+    {
+      "id": "2505",
+      "name": "Darren Waller",
+      "pos": "TE",
+      "nfl": "CAR",
+      "age": 34,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": 6.86,
+      "adds": 38016,
+      "value": 12,
+      "ecr": 287.3
     },
     {
       "id": "12496",
@@ -784,23 +798,9 @@
       "injury_part": null,
       "depth": 3,
       "proj": 5.89,
-      "adds": 32112,
+      "adds": 33474,
       "value": 2,
       "ecr": 362.7
-    },
-    {
-      "id": "2505",
-      "name": "Darren Waller",
-      "pos": "TE",
-      "nfl": "CAR",
-      "age": 34,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": 6.85,
-      "adds": 29331,
-      "value": 12,
-      "ecr": 287.3
     },
     {
       "id": "4177",
@@ -812,23 +812,9 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.91,
-      "adds": 21627,
+      "adds": 23736,
       "value": 17,
       "ecr": 272.3
-    },
-    {
-      "id": "7527",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "nfl": "SF",
-      "age": 28,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": 12.44,
-      "adds": 18085,
-      "value": 37,
-      "ecr": 240
     },
     {
       "id": "9482",
@@ -839,8 +825,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 4.85,
-      "adds": 17829,
+      "proj": 4.72,
+      "adds": 23130,
       "value": 156,
       "ecr": 179
     },
@@ -854,23 +840,23 @@
       "injury_part": null,
       "depth": 1,
       "proj": 7.02,
-      "adds": 16929,
+      "adds": 17595,
       "value": 18,
       "ecr": 270
     },
     {
-      "id": "12544",
-      "name": "LeQuint Allen Jr.",
-      "pos": "RB",
-      "nfl": "JAX",
-      "age": 22,
+      "id": "7527",
+      "name": "Mac Jones",
+      "pos": "QB",
+      "nfl": "SF",
+      "age": 28,
       "injury": null,
       "injury_part": null,
-      "depth": 3,
-      "proj": 5.4,
-      "adds": 14192,
-      "value": 6,
-      "ecr": 318.3
+      "depth": 1,
+      "proj": 12.14,
+      "adds": 12531,
+      "value": 37,
+      "ecr": 240
     },
     {
       "id": "6130",
@@ -881,8 +867,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 6.93,
-      "adds": 13851,
+      "proj": 6.95,
+      "adds": 12510,
       "value": 5,
       "ecr": 321.8
     },
@@ -896,23 +882,23 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.41,
-      "adds": 10390,
+      "adds": 12455,
       "value": 54,
       "ecr": 224.2
     },
     {
-      "id": "260",
-      "name": "Josh Johnson",
-      "pos": "QB",
-      "nfl": "ARI",
-      "age": 40,
+      "id": "12544",
+      "name": "LeQuint Allen Jr.",
+      "pos": "RB",
+      "nfl": "JAX",
+      "age": 22,
       "injury": null,
       "injury_part": null,
-      "depth": 1,
-      "proj": 13.72,
-      "adds": 9329,
-      "value": 1,
-      "ecr": 393.3
+      "depth": 3,
+      "proj": 5.4,
+      "adds": 11488,
+      "value": 6,
+      "ecr": 318.3
     },
     {
       "id": "12491",
@@ -924,9 +910,23 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.07,
-      "adds": 9000,
+      "adds": 8220,
       "value": 18,
       "ecr": 270.5
+    },
+    {
+      "id": "260",
+      "name": "Josh Johnson",
+      "pos": "QB",
+      "nfl": "ARI",
+      "age": 40,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": 13.72,
+      "adds": 7438,
+      "value": 1,
+      "ecr": 393.3
     }
   ]
 }
