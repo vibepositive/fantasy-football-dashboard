@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:47:25.181Z",
+  "generated_at": "2026-12-05T19:18:20.907Z",
   "league": {
     "league_id": "1312504205092610048",
     "name": "Mettlers ",
@@ -181,7 +181,7 @@
         "depth_chart_order": 1,
         "age": 26,
         "years_exp": 4,
-        "projection": 20.03,
+        "projection": 20.15,
         "projection_opponent": "NYG",
         "projection_game_id": "202611323",
         "trending_adds": 0,
@@ -233,7 +233,7 @@
         "depth_chart_order": 1,
         "age": 28,
         "years_exp": 4,
-        "projection": 11.99,
+        "projection": 11.95,
         "projection_opponent": "HOU",
         "projection_game_id": "202611328",
         "trending_adds": 0,
@@ -285,10 +285,10 @@
         "depth_chart_order": 1,
         "age": 23,
         "years_exp": 0,
-        "projection": 6.33,
+        "projection": 6.4,
         "projection_opponent": "DEN",
         "projection_game_id": "202611310",
-        "trending_adds": 17208,
+        "trending_adds": 15288,
         "dynasty_value_1qb": 636,
         "dynasty_value_2qb": 616,
         "dynasty_ecr_1qb": 119.3,
@@ -340,7 +340,7 @@
         "projection": 7.02,
         "projection_opponent": "CIN",
         "projection_game_id": "202611308",
-        "trending_adds": 34450,
+        "trending_adds": 28750,
         "dynasty_value_1qb": 153,
         "dynasty_value_2qb": 132,
         "dynasty_ecr_1qb": 180,
@@ -363,10 +363,10 @@
         "depth_chart_order": 1,
         "age": 24,
         "years_exp": 2,
-        "projection": 6.85,
+        "projection": 6.8,
         "projection_opponent": "DAL",
         "projection_game_id": "202611330",
-        "trending_adds": 119820,
+        "trending_adds": 123528,
         "dynasty_value_1qb": 173,
         "dynasty_value_2qb": 152,
         "dynasty_ecr_1qb": 174.6,
@@ -392,7 +392,7 @@
         "projection": 6.53,
         "projection_opponent": "GB",
         "projection_game_id": "202611322",
-        "trending_adds": 93345,
+        "trending_adds": 85624,
         "dynasty_value_1qb": 56,
         "dynasty_value_2qb": 59,
         "dynasty_ecr_1qb": 222.6,
@@ -527,10 +527,10 @@
         "depth_chart_order": 2,
         "age": 24,
         "years_exp": 2,
-        "projection": 6.06,
+        "projection": 6.04,
         "projection_opponent": "ARI",
         "projection_game_id": "202611301",
-        "trending_adds": 9134,
+        "trending_adds": 9654,
         "starter": false,
         "reserve": false,
         "taxi": false,
@@ -585,10 +585,10 @@
         "depth_chart_order": 1,
         "age": 24,
         "years_exp": 2,
-        "projection": 6.85,
+        "projection": 6.8,
         "projection_opponent": "DAL",
         "projection_game_id": "202611330",
-        "trending_adds": 119820,
+        "trending_adds": 123528,
         "starter": true,
         "reserve": false,
         "taxi": false,
@@ -675,7 +675,7 @@
         "projection": 17.11,
         "projection_opponent": "CAR",
         "projection_game_id": "202611320",
-        "trending_adds": 15688,
+        "trending_adds": 16864,
         "starter": false,
         "reserve": false,
         "taxi": false,
@@ -704,7 +704,7 @@
         "projection": 6.53,
         "projection_opponent": "GB",
         "projection_game_id": "202611322",
-        "trending_adds": 93345,
+        "trending_adds": 85624,
         "starter": true,
         "reserve": false,
         "taxi": false,
@@ -733,7 +733,7 @@
         "projection": 7.02,
         "projection_opponent": "CIN",
         "projection_game_id": "202611308",
-        "trending_adds": 34450,
+        "trending_adds": 28750,
         "starter": true,
         "reserve": false,
         "taxi": false,
@@ -791,7 +791,7 @@
         "projection": null,
         "projection_opponent": null,
         "projection_game_id": null,
-        "trending_adds": 7952,
+        "trending_adds": 7280,
         "starter": false,
         "reserve": false,
         "taxi": false,
@@ -846,10 +846,10 @@
         "depth_chart_order": 1,
         "age": 23,
         "years_exp": 0,
-        "projection": 6.33,
+        "projection": 6.4,
         "projection_opponent": "DEN",
         "projection_game_id": "202611310",
-        "trending_adds": 17208,
+        "trending_adds": 15288,
         "starter": true,
         "reserve": false,
         "taxi": false,
@@ -965,7 +965,7 @@
         "projection": null,
         "projection_opponent": null,
         "projection_game_id": null,
-        "trending_adds": 11250,
+        "trending_adds": 10350,
         "starter": false,
         "reserve": false,
         "taxi": false,
@@ -1020,7 +1020,7 @@
         "depth_chart_order": 1,
         "age": 26,
         "years_exp": 4,
-        "projection": 20.03,
+        "projection": 20.15,
         "projection_opponent": "NYG",
         "projection_game_id": "202611323",
         "trending_adds": 0,
@@ -1049,7 +1049,7 @@
         "depth_chart_order": 1,
         "age": 28,
         "years_exp": 4,
-        "projection": 11.99,
+        "projection": 11.95,
         "projection_opponent": "HOU",
         "projection_game_id": "202611328",
         "trending_adds": 0,
@@ -1105,7 +1105,7 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 2,
-          "projection": 19.7,
+          "projection": 19.6,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -1131,7 +1131,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 5,
-          "projection": 12.86,
+          "projection": 12.98,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -1183,7 +1183,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 2,
-          "projection": 12.41,
+          "projection": 12.48,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -1235,7 +1235,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 12.24,
+          "projection": 12.31,
           "projection_opponent": "PHI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -1261,7 +1261,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 7,
-          "projection": 7.05,
+          "projection": 6.97,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -1290,7 +1290,7 @@
           "projection": 7.22,
           "projection_opponent": "KC",
           "projection_game_id": "202611332",
-          "trending_adds": 12591,
+          "trending_adds": 10458,
           "dynasty_value_1qb": 101,
           "dynasty_value_2qb": 89,
           "dynasty_ecr_1qb": 197.8,
@@ -1370,7 +1370,7 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 2,
-          "projection": 19.7,
+          "projection": 19.6,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -1399,10 +1399,10 @@
           "depth_chart_order": 4,
           "age": 24,
           "years_exp": 2,
-          "projection": 5.24,
+          "projection": 5.19,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
-          "trending_adds": 9256,
+          "trending_adds": 9128,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -1428,7 +1428,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 2,
-          "projection": 12.41,
+          "projection": 12.48,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -1518,7 +1518,7 @@
           "projection": 7.22,
           "projection_opponent": "KC",
           "projection_game_id": "202611332",
-          "trending_adds": 12591,
+          "trending_adds": 10458,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -1602,7 +1602,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 7,
-          "projection": 7.05,
+          "projection": 6.97,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -1689,7 +1689,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 5,
-          "projection": 12.86,
+          "projection": 12.98,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -1747,7 +1747,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 12.24,
+          "projection": 12.31,
           "projection_opponent": "PHI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -1970,10 +1970,10 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 1,
-          "projection": 10.14,
+          "projection": 10.11,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
-          "trending_adds": 35361,
+          "trending_adds": 31275,
           "dynasty_value_1qb": 267,
           "dynasty_value_2qb": 215,
           "dynasty_ecr_1qb": 156.3,
@@ -1996,7 +1996,7 @@
           "depth_chart_order": 1,
           "age": 21,
           "years_exp": 0,
-          "projection": 10.87,
+          "projection": 10.81,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -2022,7 +2022,7 @@
           "depth_chart_order": 2,
           "age": 24,
           "years_exp": 2,
-          "projection": 10.32,
+          "projection": 10.21,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -2048,7 +2048,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 11.71,
+          "projection": 11.79,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -2074,10 +2074,10 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 3,
-          "projection": 13.86,
+          "projection": 13.95,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 10557,
+          "trending_adds": 10179,
           "dynasty_value_1qb": 519,
           "dynasty_value_2qb": 400,
           "dynasty_ecr_1qb": 128,
@@ -2103,7 +2103,7 @@
           "projection": 7.05,
           "projection_opponent": "GB",
           "projection_game_id": "202611322",
-          "trending_adds": 10960,
+          "trending_adds": 10112,
           "dynasty_value_1qb": 3868,
           "dynasty_value_2qb": 2836,
           "dynasty_ecr_1qb": 42.5,
@@ -2290,10 +2290,10 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 2,
-          "projection": 17.07,
+          "projection": 17.16,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
-          "trending_adds": 19398,
+          "trending_adds": 23208,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -2348,7 +2348,7 @@
           "depth_chart_order": 2,
           "age": 24,
           "years_exp": 2,
-          "projection": 10.32,
+          "projection": 10.21,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -2467,7 +2467,7 @@
           "projection": 6,
           "projection_opponent": "TB",
           "projection_game_id": "202611333",
-          "trending_adds": 8064,
+          "trending_adds": 7176,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -2522,10 +2522,10 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 1,
-          "projection": 10.14,
+          "projection": 10.11,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
-          "trending_adds": 35361,
+          "trending_adds": 31275,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -2551,7 +2551,7 @@
           "depth_chart_order": 1,
           "age": 21,
           "years_exp": 0,
-          "projection": 10.87,
+          "projection": 10.81,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -2583,7 +2583,7 @@
           "projection": 7.05,
           "projection_opponent": "GB",
           "projection_game_id": "202611322",
-          "trending_adds": 10960,
+          "trending_adds": 10112,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -2641,7 +2641,7 @@
           "projection": 5.21,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
-          "trending_adds": 12414,
+          "trending_adds": 13506,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -2667,10 +2667,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 7.25,
+          "projection": 7.14,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
-          "trending_adds": 39872,
+          "trending_adds": 34776,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -2699,7 +2699,7 @@
           "projection": 7.99,
           "projection_opponent": "DET",
           "projection_game_id": "202611302",
-          "trending_adds": 62062,
+          "trending_adds": 58639,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -2725,7 +2725,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 11.71,
+          "projection": 11.79,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -2754,7 +2754,7 @@
           "depth_chart_order": 3,
           "age": 27,
           "years_exp": 4,
-          "projection": 4.62,
+          "projection": 4.6,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -2841,10 +2841,10 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 3,
-          "projection": 13.86,
+          "projection": 13.95,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 10557,
+          "trending_adds": 10179,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -2925,7 +2925,7 @@
           "projection": null,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
-          "trending_adds": 10132,
+          "trending_adds": 0,
           "dynasty_value_1qb": 105,
           "dynasty_value_2qb": 87,
           "dynasty_ecr_1qb": 196.1,
@@ -2974,7 +2974,7 @@
           "depth_chart_order": 2,
           "age": 31,
           "years_exp": 8,
-          "projection": 5.14,
+          "projection": 5.2,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -3000,10 +3000,10 @@
           "depth_chart_order": 2,
           "age": 22,
           "years_exp": 0,
-          "projection": 6.27,
+          "projection": 6.26,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
-          "trending_adds": 20920,
+          "trending_adds": 19712,
           "dynasty_value_1qb": 2551,
           "dynasty_value_2qb": 1902,
           "dynasty_ecr_1qb": 60.2,
@@ -3026,10 +3026,10 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 5.87,
+          "projection": 5.82,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
-          "trending_adds": 8830,
+          "trending_adds": 8670,
           "dynasty_value_1qb": 226,
           "dynasty_value_2qb": 179,
           "dynasty_ecr_1qb": 163.4,
@@ -3055,7 +3055,7 @@
           "projection": 7.04,
           "projection_opponent": "CAR",
           "projection_game_id": "202611320",
-          "trending_adds": 56565,
+          "trending_adds": 55476,
           "dynasty_value_1qb": 1055,
           "dynasty_value_2qb": 752,
           "dynasty_ecr_1qb": 97.8,
@@ -3078,10 +3078,10 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 3,
-          "projection": 12.24,
+          "projection": 12.22,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
-          "trending_adds": 118269,
+          "trending_adds": 138618,
           "dynasty_value_1qb": 155,
           "dynasty_value_2qb": 128,
           "dynasty_ecr_1qb": 179.4,
@@ -3134,10 +3134,10 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 3,
-          "projection": 12.24,
+          "projection": 12.22,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
-          "trending_adds": 118269,
+          "trending_adds": 138618,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -3166,7 +3166,7 @@
           "projection": null,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
-          "trending_adds": 10132,
+          "trending_adds": 0,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -3195,7 +3195,7 @@
           "projection": null,
           "projection_opponent": null,
           "projection_game_id": "202611334",
-          "trending_adds": 15975,
+          "trending_adds": 0,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -3221,10 +3221,10 @@
           "depth_chart_order": 2,
           "age": 22,
           "years_exp": 0,
-          "projection": 6.27,
+          "projection": 6.26,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
-          "trending_adds": 20920,
+          "trending_adds": 19712,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -3250,7 +3250,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 16.67,
+          "projection": 16.47,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -3366,10 +3366,10 @@
           "depth_chart_order": 1,
           "age": 32,
           "years_exp": 9,
-          "projection": 4.62,
+          "projection": 4.68,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
-          "trending_adds": 8016,
+          "trending_adds": 7496,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -3395,7 +3395,7 @@
           "depth_chart_order": 3,
           "age": 31,
           "years_exp": 8,
-          "projection": 4.54,
+          "projection": 4.51,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -3424,7 +3424,7 @@
           "depth_chart_order": 2,
           "age": 31,
           "years_exp": 8,
-          "projection": 5.14,
+          "projection": 5.2,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -3511,7 +3511,7 @@
           "depth_chart_order": 3,
           "age": 29,
           "years_exp": 6,
-          "projection": 2.47,
+          "projection": 2.48,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -3540,10 +3540,10 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 5.87,
+          "projection": 5.82,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
-          "trending_adds": 8830,
+          "trending_adds": 8670,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -3572,7 +3572,7 @@
           "projection": 10.82,
           "projection_opponent": "CAR",
           "projection_game_id": "202611320",
-          "trending_adds": 19020,
+          "trending_adds": 18490,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -3601,7 +3601,7 @@
           "projection": 7.04,
           "projection_opponent": "CAR",
           "projection_game_id": "202611320",
-          "trending_adds": 56565,
+          "trending_adds": 55476,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -3653,7 +3653,7 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 2,
-          "projection": 17.6,
+          "projection": 17.43,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -3734,7 +3734,7 @@
           "projection": 6.53,
           "projection_opponent": "LAR",
           "projection_game_id": "202611332",
-          "trending_adds": 14715,
+          "trending_adds": 10740,
           "dynasty_value_1qb": 1249,
           "dynasty_value_2qb": 931,
           "dynasty_ecr_1qb": 90.6,
@@ -3783,10 +3783,10 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 5.5,
+          "projection": 5.44,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
-          "trending_adds": 114674,
+          "trending_adds": 102375,
           "dynasty_value_1qb": 41,
           "dynasty_value_2qb": 47,
           "dynasty_ecr_1qb": 235.8,
@@ -3812,7 +3812,7 @@
           "projection": 13.48,
           "projection_opponent": "KC",
           "projection_game_id": "202611332",
-          "trending_adds": 7648,
+          "trending_adds": 0,
           "dynasty_value_1qb": 1025,
           "dynasty_value_2qb": 799,
           "dynasty_ecr_1qb": 99,
@@ -3861,10 +3861,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 6.64,
+          "projection": 6.68,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
-          "trending_adds": 114620,
+          "trending_adds": 102020,
           "dynasty_value_1qb": 304,
           "dynasty_value_2qb": 238,
           "dynasty_ecr_1qb": 150.7,
@@ -3918,7 +3918,7 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 2,
-          "projection": 17.6,
+          "projection": 17.43,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -3979,7 +3979,7 @@
           "projection": 13.48,
           "projection_opponent": "KC",
           "projection_game_id": "202611332",
-          "trending_adds": 7648,
+          "trending_adds": 0,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -4063,10 +4063,10 @@
           "depth_chart_order": 3,
           "age": 23,
           "years_exp": 1,
-          "projection": 6.99,
+          "projection": 7.07,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
-          "trending_adds": 57168,
+          "trending_adds": 53688,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -4208,7 +4208,7 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 5.72,
+          "projection": 5.66,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -4237,10 +4237,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 6.64,
+          "projection": 6.68,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
-          "trending_adds": 114620,
+          "trending_adds": 102020,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -4266,7 +4266,7 @@
           "depth_chart_order": 2,
           "age": 22,
           "years_exp": 0,
-          "projection": 3.29,
+          "projection": 3.33,
           "projection_opponent": "DEN",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -4295,10 +4295,10 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 5.5,
+          "projection": 5.44,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
-          "trending_adds": 114674,
+          "trending_adds": 102375,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -4385,7 +4385,7 @@
           "projection": null,
           "projection_opponent": null,
           "projection_game_id": "202611306",
-          "trending_adds": 8262,
+          "trending_adds": 0,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -4414,7 +4414,7 @@
           "projection": 6.53,
           "projection_opponent": "LAR",
           "projection_game_id": "202611332",
-          "trending_adds": 14715,
+          "trending_adds": 10740,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -4466,7 +4466,7 @@
           "depth_chart_order": 1,
           "age": 31,
           "years_exp": 8,
-          "projection": 16,
+          "projection": 16.01,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
           "trending_adds": 0,
@@ -4492,10 +4492,10 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 12.05,
+          "projection": 12.13,
           "projection_opponent": "PHI",
           "projection_game_id": "202611301",
-          "trending_adds": 29035,
+          "trending_adds": 27600,
           "dynasty_value_1qb": 167,
           "dynasty_value_2qb": 141,
           "dynasty_ecr_1qb": 176.3,
@@ -4544,7 +4544,7 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 3,
-          "projection": 23.27,
+          "projection": 23.07,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -4570,7 +4570,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 5,
-          "projection": 14.58,
+          "projection": 14.6,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -4596,10 +4596,10 @@
           "depth_chart_order": 1,
           "age": 31,
           "years_exp": 8,
-          "projection": 6.26,
+          "projection": 6.27,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
-          "trending_adds": 16892,
+          "trending_adds": 16724,
           "dynasty_value_1qb": 62,
           "dynasty_value_2qb": 60,
           "dynasty_ecr_1qb": 218.2,
@@ -4648,7 +4648,7 @@
           "depth_chart_order": 2,
           "age": 25,
           "years_exp": 4,
-          "projection": 10.99,
+          "projection": 10.89,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -4754,10 +4754,10 @@
           "depth_chart_order": 6,
           "age": 25,
           "years_exp": 1,
-          "projection": 8.71,
+          "projection": 8.66,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
-          "trending_adds": 37508,
+          "trending_adds": 31224,
           "dynasty_value_1qb": 362,
           "dynasty_value_2qb": 284,
           "dynasty_ecr_1qb": 143.3,
@@ -4867,10 +4867,10 @@
           "depth_chart_order": 6,
           "age": 25,
           "years_exp": 1,
-          "projection": 8.71,
+          "projection": 8.66,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
-          "trending_adds": 37508,
+          "trending_adds": 31224,
           "starter": false,
           "reserve": true,
           "taxi": false,
@@ -4896,10 +4896,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 1,
-          "projection": 6.33,
+          "projection": 6.3,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
-          "trending_adds": 122132,
+          "trending_adds": 103316,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -4925,10 +4925,10 @@
           "depth_chart_order": 3,
           "age": 25,
           "years_exp": 1,
-          "projection": 5.04,
+          "projection": 5.02,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
-          "trending_adds": 10206,
+          "trending_adds": 8638,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5012,10 +5012,10 @@
           "depth_chart_order": 2,
           "age": 33,
           "years_exp": 9,
-          "projection": 6.01,
+          "projection": 5.96,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 39900,
+          "trending_adds": 28422,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5041,7 +5041,7 @@
           "depth_chart_order": 1,
           "age": 31,
           "years_exp": 8,
-          "projection": 16,
+          "projection": 16.01,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
           "trending_adds": 0,
@@ -5070,10 +5070,10 @@
           "depth_chart_order": 1,
           "age": 31,
           "years_exp": 8,
-          "projection": 6.26,
+          "projection": 6.27,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
-          "trending_adds": 16892,
+          "trending_adds": 16724,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -5128,10 +5128,10 @@
           "depth_chart_order": 2,
           "age": 28,
           "years_exp": 6,
-          "projection": 8.13,
+          "projection": 8.09,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
-          "trending_adds": 15390,
+          "trending_adds": 13040,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5157,7 +5157,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 5,
-          "projection": 14.58,
+          "projection": 14.6,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -5186,10 +5186,10 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 12.05,
+          "projection": 12.13,
           "projection_opponent": "PHI",
           "projection_game_id": "202611301",
-          "trending_adds": 29035,
+          "trending_adds": 27600,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -5215,10 +5215,10 @@
           "depth_chart_order": 2,
           "age": 26,
           "years_exp": 4,
-          "projection": 6.96,
+          "projection": 6.93,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
-          "trending_adds": 124488,
+          "trending_adds": 139034,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5244,7 +5244,7 @@
           "depth_chart_order": 2,
           "age": 25,
           "years_exp": 4,
-          "projection": 10.99,
+          "projection": 10.89,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -5389,7 +5389,7 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 3,
-          "projection": 23.27,
+          "projection": 23.07,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -5444,7 +5444,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 20.03,
+          "projection": 20.15,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -5496,7 +5496,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 4,
-          "projection": 11.99,
+          "projection": 11.95,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -5548,10 +5548,10 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 6.33,
+          "projection": 6.4,
           "projection_opponent": "DEN",
           "projection_game_id": "202611310",
-          "trending_adds": 17208,
+          "trending_adds": 15288,
           "dynasty_value_1qb": 636,
           "dynasty_value_2qb": 616,
           "dynasty_ecr_1qb": 119.3,
@@ -5603,7 +5603,7 @@
           "projection": 7.02,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
-          "trending_adds": 34450,
+          "trending_adds": 28750,
           "dynasty_value_1qb": 153,
           "dynasty_value_2qb": 132,
           "dynasty_ecr_1qb": 180,
@@ -5626,10 +5626,10 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 2,
-          "projection": 6.85,
+          "projection": 6.8,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 119820,
+          "trending_adds": 123528,
           "dynasty_value_1qb": 173,
           "dynasty_value_2qb": 152,
           "dynasty_ecr_1qb": 174.6,
@@ -5655,7 +5655,7 @@
           "projection": 6.53,
           "projection_opponent": "GB",
           "projection_game_id": "202611322",
-          "trending_adds": 93345,
+          "trending_adds": 85624,
           "dynasty_value_1qb": 56,
           "dynasty_value_2qb": 59,
           "dynasty_ecr_1qb": 222.6,
@@ -5790,10 +5790,10 @@
           "depth_chart_order": 2,
           "age": 24,
           "years_exp": 2,
-          "projection": 6.06,
+          "projection": 6.04,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
-          "trending_adds": 9134,
+          "trending_adds": 9654,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5848,10 +5848,10 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 2,
-          "projection": 6.85,
+          "projection": 6.8,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 119820,
+          "trending_adds": 123528,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -5938,7 +5938,7 @@
           "projection": 17.11,
           "projection_opponent": "CAR",
           "projection_game_id": "202611320",
-          "trending_adds": 15688,
+          "trending_adds": 16864,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -5967,7 +5967,7 @@
           "projection": 6.53,
           "projection_opponent": "GB",
           "projection_game_id": "202611322",
-          "trending_adds": 93345,
+          "trending_adds": 85624,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -5996,7 +5996,7 @@
           "projection": 7.02,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
-          "trending_adds": 34450,
+          "trending_adds": 28750,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -6054,7 +6054,7 @@
           "projection": null,
           "projection_opponent": null,
           "projection_game_id": null,
-          "trending_adds": 7952,
+          "trending_adds": 7280,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -6109,10 +6109,10 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 6.33,
+          "projection": 6.4,
           "projection_opponent": "DEN",
           "projection_game_id": "202611310",
-          "trending_adds": 17208,
+          "trending_adds": 15288,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -6228,7 +6228,7 @@
           "projection": null,
           "projection_opponent": null,
           "projection_game_id": null,
-          "trending_adds": 11250,
+          "trending_adds": 10350,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -6283,7 +6283,7 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 4,
-          "projection": 20.03,
+          "projection": 20.15,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -6312,7 +6312,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 4,
-          "projection": 11.99,
+          "projection": 11.95,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -6419,7 +6419,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 6,
-          "projection": 13.49,
+          "projection": 13.47,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -6445,7 +6445,7 @@
           "depth_chart_order": 2,
           "age": 27,
           "years_exp": 6,
-          "projection": 12.16,
+          "projection": 12.17,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -6523,7 +6523,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 5,
-          "projection": 12.81,
+          "projection": 12.79,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -6575,10 +6575,10 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 1,
-          "projection": 8.16,
+          "projection": 8.17,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
-          "trending_adds": 7623,
+          "trending_adds": 7420,
           "dynasty_value_1qb": 4485,
           "dynasty_value_2qb": 3086,
           "dynasty_ecr_1qb": 36.2,
@@ -6690,7 +6690,7 @@
           "depth_chart_order": 3,
           "age": 24,
           "years_exp": 2,
-          "projection": 4.95,
+          "projection": 4.88,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -6748,10 +6748,10 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 1,
-          "projection": 8.16,
+          "projection": 8.17,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
-          "trending_adds": 7623,
+          "trending_adds": 7420,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -6777,10 +6777,10 @@
           "depth_chart_order": 2,
           "age": 24,
           "years_exp": 1,
-          "projection": 6.4,
+          "projection": 6.41,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
-          "trending_adds": 0,
+          "trending_adds": 6630,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -6896,7 +6896,7 @@
           "projection": 5.33,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
-          "trending_adds": 53415,
+          "trending_adds": 59166,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -6922,7 +6922,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 6,
-          "projection": 13.49,
+          "projection": 13.47,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -6951,7 +6951,7 @@
           "depth_chart_order": 2,
           "age": 27,
           "years_exp": 6,
-          "projection": 12.16,
+          "projection": 12.17,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -6980,7 +6980,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 5,
-          "projection": 17.07,
+          "projection": 16.81,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -7009,7 +7009,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 5,
-          "projection": 12.81,
+          "projection": 12.79,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -7209,7 +7209,7 @@
           "projection": 12.61,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 7758,
+          "trending_adds": 7596,
           "dynasty_value_1qb": 488,
           "dynasty_value_2qb": 403,
           "dynasty_ecr_1qb": 130.6,
@@ -7232,7 +7232,7 @@
           "depth_chart_order": 1,
           "age": 30,
           "years_exp": 9,
-          "projection": 18.85,
+          "projection": 18.9,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -7258,7 +7258,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 6,
-          "projection": 14.22,
+          "projection": 14.1,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -7310,7 +7310,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 9,
-          "projection": 11.58,
+          "projection": 11.64,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -7336,7 +7336,7 @@
           "depth_chart_order": 1,
           "age": 22,
           "years_exp": 1,
-          "projection": 12.34,
+          "projection": 12.21,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -7362,7 +7362,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 8,
-          "projection": 9.86,
+          "projection": 9.81,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -7381,8 +7381,8 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_body_part": "Concussion",
+          "injury_status": null,
+          "injury_body_part": null,
           "practice_description": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -7497,7 +7497,7 @@
           "depth_chart_order": 3,
           "age": 26,
           "years_exp": 3,
-          "projection": 4.11,
+          "projection": 4.08,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -7555,10 +7555,10 @@
           "depth_chart_order": 1,
           "age": 26,
           "years_exp": 2,
-          "projection": 15.21,
+          "projection": 15.14,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
-          "trending_adds": 69300,
+          "trending_adds": 72336,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -7587,7 +7587,7 @@
           "projection": 6.64,
           "projection_opponent": "NE",
           "projection_game_id": "202611321",
-          "trending_adds": 23877,
+          "trending_adds": 21825,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -7635,8 +7635,8 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_body_part": "Concussion",
+          "injury_status": null,
+          "injury_body_part": null,
           "practice_description": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -7700,7 +7700,7 @@
           "depth_chart_order": 1,
           "age": 22,
           "years_exp": 1,
-          "projection": 12.34,
+          "projection": 12.21,
           "projection_opponent": "JAX",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -7729,7 +7729,7 @@
           "depth_chart_order": 2,
           "age": 22,
           "years_exp": 0,
-          "projection": 7.84,
+          "projection": 7.85,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -7758,7 +7758,7 @@
           "depth_chart_order": 1,
           "age": 30,
           "years_exp": 9,
-          "projection": 18.85,
+          "projection": 18.9,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -7787,7 +7787,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 9,
-          "projection": 11.58,
+          "projection": 11.64,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -7816,7 +7816,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 8,
-          "projection": 9.86,
+          "projection": 9.81,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -7903,7 +7903,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 6,
-          "projection": 14.22,
+          "projection": 14.1,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -7932,7 +7932,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 5,
-          "projection": 9.58,
+          "projection": 9.68,
           "projection_opponent": "MIA",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -7961,7 +7961,7 @@
           "depth_chart_order": 1,
           "age": 28,
           "years_exp": 5,
-          "projection": 5.85,
+          "projection": 5.77,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -7993,7 +7993,7 @@
           "projection": 12.61,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 7758,
+          "trending_adds": 7596,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -8022,7 +8022,7 @@
           "projection": 7.71,
           "projection_opponent": "NE",
           "projection_game_id": "202611321",
-          "trending_adds": 32661,
+          "trending_adds": 30474,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -8103,7 +8103,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 2,
-          "projection": 15.74,
+          "projection": 15.85,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -8155,10 +8155,10 @@
           "depth_chart_order": 2,
           "age": 31,
           "years_exp": 9,
-          "projection": 6.59,
+          "projection": 6.57,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
-          "trending_adds": 25768,
+          "trending_adds": 28824,
           "dynasty_value_1qb": 11,
           "dynasty_value_2qb": 11,
           "dynasty_ecr_1qb": 292.5,
@@ -8181,10 +8181,10 @@
           "depth_chart_order": 2,
           "age": 27,
           "years_exp": 3,
-          "projection": 6.22,
+          "projection": 6.17,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
-          "trending_adds": 29544,
+          "trending_adds": 21256,
           "dynasty_value_1qb": 684,
           "dynasty_value_2qb": 157,
           "dynasty_ecr_1qb": 116.2,
@@ -8207,7 +8207,7 @@
           "depth_chart_order": 3,
           "age": 29,
           "years_exp": 6,
-          "projection": 5,
+          "projection": 4.95,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -8233,7 +8233,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 7.97,
+          "projection": 7.93,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -8259,7 +8259,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 11,
-          "projection": 10.64,
+          "projection": 10.57,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -8314,7 +8314,7 @@
           "projection": 6.4,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
-          "trending_adds": 24684,
+          "trending_adds": 21474,
           "dynasty_value_1qb": 267,
           "dynasty_value_2qb": 206,
           "dynasty_ecr_1qb": 156.2,
@@ -8331,7 +8331,7 @@
             "WR"
           ],
           "team": "TB",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "injury_body_part": "Knee - PCL",
           "practice_description": null,
@@ -8420,7 +8420,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 2,
-          "projection": 15.74,
+          "projection": 15.85,
           "projection_opponent": "SF",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -8470,7 +8470,7 @@
             "WR"
           ],
           "team": "TB",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "injury_body_part": "Knee - PCL",
           "practice_description": null,
@@ -8565,7 +8565,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 11,
-          "projection": 10.64,
+          "projection": 10.57,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -8597,7 +8597,7 @@
           "projection": 6.4,
           "projection_opponent": "LAC",
           "projection_game_id": "202611333",
-          "trending_adds": 24684,
+          "trending_adds": 21474,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -8652,10 +8652,10 @@
           "depth_chart_order": 2,
           "age": 31,
           "years_exp": 9,
-          "projection": 6.59,
+          "projection": 6.57,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
-          "trending_adds": 25768,
+          "trending_adds": 28824,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -8797,7 +8797,7 @@
           "depth_chart_order": 3,
           "age": 29,
           "years_exp": 6,
-          "projection": 5,
+          "projection": 4.95,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -8855,7 +8855,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 4,
-          "projection": 7.97,
+          "projection": 7.93,
           "projection_opponent": "TEN",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -8913,10 +8913,10 @@
           "depth_chart_order": 2,
           "age": 27,
           "years_exp": 3,
-          "projection": 6.22,
+          "projection": 6.17,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
-          "trending_adds": 29544,
+          "trending_adds": 21256,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -9026,7 +9026,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 10,
-          "projection": 15.42,
+          "projection": 15.33,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -9052,7 +9052,7 @@
           "depth_chart_order": 1,
           "age": 22,
           "years_exp": 1,
-          "projection": 8.46,
+          "projection": 8.37,
           "projection_opponent": "DEN",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -9130,7 +9130,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 5,
-          "projection": 12.44,
+          "projection": 12.33,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -9159,7 +9159,7 @@
           "projection": 6.3,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 15531,
+          "trending_adds": 17340,
           "dynasty_value_1qb": 196,
           "dynasty_value_2qb": 162,
           "dynasty_ecr_1qb": 169.3,
@@ -9182,10 +9182,10 @@
           "depth_chart_order": 2,
           "age": 34,
           "years_exp": 13,
-          "projection": 7.37,
+          "projection": 7.4,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
-          "trending_adds": 45036,
+          "trending_adds": 62072,
           "dynasty_value_1qb": 79,
           "dynasty_value_2qb": 64,
           "dynasty_ecr_1qb": 208.1,
@@ -9234,10 +9234,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 8.22,
+          "projection": 8.26,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 16020,
+          "trending_adds": 14391,
           "dynasty_value_1qb": 1532,
           "dynasty_value_2qb": 1097,
           "dynasty_ecr_1qb": 81.9,
@@ -9291,7 +9291,7 @@
           "depth_chart_order": 3,
           "age": 27,
           "years_exp": 3,
-          "projection": 1.2,
+          "projection": 1.19,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -9320,7 +9320,7 @@
           "depth_chart_order": 1,
           "age": 22,
           "years_exp": 1,
-          "projection": 8.46,
+          "projection": 8.37,
           "projection_opponent": "DEN",
           "projection_game_id": "202611310",
           "trending_adds": 0,
@@ -9378,10 +9378,10 @@
           "depth_chart_order": 2,
           "age": 23,
           "years_exp": 0,
-          "projection": 8.22,
+          "projection": 8.26,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 16020,
+          "trending_adds": 14391,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -9407,7 +9407,7 @@
           "depth_chart_order": 2,
           "age": 22,
           "years_exp": 0,
-          "projection": 1.73,
+          "projection": 1.72,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -9468,7 +9468,7 @@
           "projection": 5.13,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
-          "trending_adds": 10941,
+          "trending_adds": 10640,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -9494,10 +9494,10 @@
           "depth_chart_order": 2,
           "age": 34,
           "years_exp": 13,
-          "projection": 7.37,
+          "projection": 7.4,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
-          "trending_adds": 45036,
+          "trending_adds": 62072,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -9526,7 +9526,7 @@
           "projection": 19.45,
           "projection_opponent": "ATL",
           "projection_game_id": "202611302",
-          "trending_adds": 0,
+          "trending_adds": 6470,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -9555,7 +9555,7 @@
           "projection": 6.3,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 15531,
+          "trending_adds": 17340,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -9610,7 +9610,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 10,
-          "projection": 15.42,
+          "projection": 15.33,
           "projection_opponent": "SEA",
           "projection_game_id": "202611330",
           "trending_adds": 0,
@@ -9668,7 +9668,7 @@
           "depth_chart_order": 1,
           "age": 27,
           "years_exp": 5,
-          "projection": 12.44,
+          "projection": 12.33,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -9726,7 +9726,7 @@
           "depth_chart_order": 2,
           "age": 25,
           "years_exp": 3,
-          "projection": 3.98,
+          "projection": 3.93,
           "projection_opponent": "HOU",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -9865,7 +9865,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 7,
-          "projection": 13.37,
+          "projection": 13.33,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -9891,7 +9891,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 7,
-          "projection": 7.83,
+          "projection": 7.81,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -9995,7 +9995,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 12,
-          "projection": 14.52,
+          "projection": 14.59,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -10024,7 +10024,7 @@
           "projection": 7.84,
           "projection_opponent": "NE",
           "projection_game_id": "202611321",
-          "trending_adds": 13657,
+          "trending_adds": 13370,
           "dynasty_value_1qb": 2383,
           "dynasty_value_2qb": 1893,
           "dynasty_ecr_1qb": 63.1,
@@ -10093,7 +10093,7 @@
             "WR"
           ],
           "team": "NE",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "injury_body_part": "Shoulder",
           "practice_description": null,
@@ -10104,7 +10104,7 @@
           "projection": 6.26,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 21880,
+          "trending_adds": 43536,
           "dynasty_value_1qb": 330,
           "dynasty_value_2qb": 251,
           "dynasty_ecr_1qb": 147.3,
@@ -10159,7 +10159,7 @@
           "projection": 7.84,
           "projection_opponent": "NE",
           "projection_game_id": "202611321",
-          "trending_adds": 13657,
+          "trending_adds": 13370,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -10330,7 +10330,7 @@
           "depth_chart_order": 1,
           "age": 33,
           "years_exp": 12,
-          "projection": 14.52,
+          "projection": 14.59,
           "projection_opponent": "NYG",
           "projection_game_id": "202611323",
           "trending_adds": 0,
@@ -10420,7 +10420,7 @@
           "projection": 7.72,
           "projection_opponent": "CLE",
           "projection_game_id": "202611308",
-          "trending_adds": 34972,
+          "trending_adds": 32584,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -10533,7 +10533,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 7,
-          "projection": 7.83,
+          "projection": 7.81,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -10562,10 +10562,10 @@
           "depth_chart_order": 1,
           "age": 30,
           "years_exp": 7,
-          "projection": 9.03,
+          "projection": 8.9,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
-          "trending_adds": 25548,
+          "trending_adds": 29736,
           "starter": false,
           "reserve": false,
           "taxi": false,
@@ -10591,7 +10591,7 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 7,
-          "projection": 13.37,
+          "projection": 13.33,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -10641,7 +10641,7 @@
             "WR"
           ],
           "team": "NE",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "injury_body_part": "Shoulder",
           "practice_description": null,
@@ -10652,7 +10652,7 @@
           "projection": 6.26,
           "projection_opponent": "BUF",
           "projection_game_id": "202611321",
-          "trending_adds": 21880,
+          "trending_adds": 43536,
           "starter": false,
           "reserve": true,
           "taxi": false,
@@ -10762,10 +10762,10 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 8,
-          "projection": 19.89,
+          "projection": 19.78,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 45021,
+          "trending_adds": 47148,
           "dynasty_value_1qb": 370,
           "dynasty_value_2qb": 1462,
           "dynasty_ecr_1qb": 142.4,
@@ -10788,7 +10788,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 1,
-          "projection": 10.21,
+          "projection": 10.2,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -10892,7 +10892,7 @@
           "depth_chart_order": 1,
           "age": 30,
           "years_exp": 8,
-          "projection": 6.09,
+          "projection": 6.05,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -10918,7 +10918,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 3.1,
+          "projection": 3.09,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -10947,7 +10947,7 @@
           "projection": 8.26,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
-          "trending_adds": 13032,
+          "trending_adds": 15021,
           "dynasty_value_1qb": 2870,
           "dynasty_value_2qb": 2154,
           "dynasty_ecr_1qb": 55.2,
@@ -10971,7 +10971,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 1,
-          "projection": 3.36,
+          "projection": 3.31,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -11030,7 +11030,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 1,
-          "projection": 10.21,
+          "projection": 10.2,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
           "trending_adds": 0,
@@ -11088,7 +11088,7 @@
           "depth_chart_order": 1,
           "age": 24,
           "years_exp": 1,
-          "projection": 14.86,
+          "projection": 14.75,
           "projection_opponent": "WAS",
           "projection_game_id": "202611334",
           "trending_adds": 0,
@@ -11118,7 +11118,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 1,
-          "projection": 3.36,
+          "projection": 3.31,
           "projection_opponent": "CHI",
           "projection_game_id": "202611306",
           "trending_adds": 0,
@@ -11150,7 +11150,7 @@
           "projection": 8.26,
           "projection_opponent": "CIN",
           "projection_game_id": "202611308",
-          "trending_adds": 13032,
+          "trending_adds": 15021,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -11205,7 +11205,7 @@
           "depth_chart_order": 1,
           "age": 23,
           "years_exp": 0,
-          "projection": 3.1,
+          "projection": 3.09,
           "projection_opponent": "ARI",
           "projection_game_id": "202611301",
           "trending_adds": 0,
@@ -11263,10 +11263,10 @@
           "depth_chart_order": 1,
           "age": 29,
           "years_exp": 8,
-          "projection": 19.89,
+          "projection": 19.78,
           "projection_opponent": "DAL",
           "projection_game_id": "202611330",
-          "trending_adds": 45021,
+          "trending_adds": 47148,
           "starter": true,
           "reserve": false,
           "taxi": false,
@@ -11292,7 +11292,7 @@
           "depth_chart_order": 1,
           "age": 30,
           "years_exp": 8,
-          "projection": 6.09,
+          "projection": 6.05,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -11466,7 +11466,7 @@
           "depth_chart_order": 1,
           "age": 25,
           "years_exp": 3,
-          "projection": 17.38,
+          "projection": 17.22,
           "projection_opponent": "PIT",
           "projection_game_id": "202611328",
           "trending_adds": 0,
@@ -11499,10 +11499,10 @@
       "depth_chart_order": 1,
       "age": 29,
       "years_exp": 7,
-      "projection": 8.75,
+      "projection": 8.78,
       "projection_opponent": "SF",
       "projection_game_id": "202611323",
-      "trending_adds": 1201500,
+      "trending_adds": 1424313,
       "dynasty_value_1qb": 6,
       "dynasty_value_2qb": 14,
       "dynasty_ecr_1qb": 317.4,
@@ -11528,7 +11528,7 @@
       "projection": 5.62,
       "projection_opponent": "LAC",
       "projection_game_id": "202611333",
-      "trending_adds": 319068,
+      "trending_adds": 252612,
       "dynasty_value_1qb": 11,
       "dynasty_value_2qb": 19,
       "dynasty_ecr_1qb": 290.8,
@@ -11551,10 +11551,36 @@
       "depth_chart_order": 1,
       "age": 29,
       "years_exp": 5,
-      "projection": 5.63,
+      "projection": 5.66,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
-      "trending_adds": 70288
+      "trending_adds": 66976
+    },
+    {
+      "player_id": "2359",
+      "full_name": "Ameer Abdullah",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "JAX",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "age": 33,
+      "years_exp": 11,
+      "projection": 5.28,
+      "projection_opponent": "CHI",
+      "projection_game_id": "202611306",
+      "trending_adds": 59811,
+      "dynasty_value_1qb": 2,
+      "dynasty_value_2qb": 2,
+      "dynasty_ecr_1qb": 360,
+      "dynasty_ecr_2qb": 360,
+      "dynasty_pos_ecr": 118.3
     },
     {
       "player_id": "12524",
@@ -11572,10 +11598,10 @@
       "depth_chart_order": 1,
       "age": 24,
       "years_exp": 1,
-      "projection": 12.74,
+      "projection": 12.75,
       "projection_opponent": "CIN",
       "projection_game_id": "202611308",
-      "trending_adds": 47680,
+      "trending_adds": 50048,
       "dynasty_value_1qb": 55,
       "dynasty_value_2qb": 219,
       "dynasty_ecr_1qb": 223.7,
@@ -11598,10 +11624,10 @@
       "depth_chart_order": 1,
       "age": 24,
       "years_exp": 1,
-      "projection": 5.19,
+      "projection": 5.16,
       "projection_opponent": "WAS",
       "projection_game_id": "202611334",
-      "trending_adds": 44646,
+      "trending_adds": 48454,
       "dynasty_value_1qb": 140,
       "dynasty_value_2qb": 108,
       "dynasty_ecr_1qb": 183.6,
@@ -11609,30 +11635,30 @@
       "dynasty_pos_ecr": 30.4
     },
     {
-      "player_id": "2359",
-      "full_name": "Ameer Abdullah",
-      "position": "RB",
+      "player_id": "13299",
+      "full_name": "Nate Boerkircher",
+      "position": "TE",
       "fantasy_positions": [
-        "RB"
+        "TE"
       ],
       "team": "JAX",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "age": 33,
-      "years_exp": 11,
-      "projection": 5.29,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 1,
+      "age": 25,
+      "years_exp": 0,
+      "projection": 5.14,
       "projection_opponent": "CHI",
       "projection_game_id": "202611306",
-      "trending_adds": 43830,
-      "dynasty_value_1qb": 2,
-      "dynasty_value_2qb": 2,
-      "dynasty_ecr_1qb": 360,
-      "dynasty_ecr_2qb": 360,
-      "dynasty_pos_ecr": 118.3
+      "trending_adds": 41464,
+      "dynasty_value_1qb": 10,
+      "dynasty_value_2qb": 16,
+      "dynasty_ecr_1qb": 297.2,
+      "dynasty_ecr_2qb": 275.5,
+      "dynasty_pos_ecr": 49.2
     },
     {
       "player_id": "11562",
@@ -11653,38 +11679,12 @@
       "projection": 12.9,
       "projection_opponent": "GB",
       "projection_game_id": "202611322",
-      "trending_adds": 39888,
+      "trending_adds": 39736,
       "dynasty_value_1qb": 7,
       "dynasty_value_2qb": 3,
       "dynasty_ecr_1qb": 310.6,
       "dynasty_ecr_2qb": 347.6,
       "dynasty_pos_ecr": 52.6
-    },
-    {
-      "player_id": "13299",
-      "full_name": "Nate Boerkircher",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "JAX",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 1,
-      "age": 25,
-      "years_exp": 0,
-      "projection": 5.21,
-      "projection_opponent": "CHI",
-      "projection_game_id": "202611306",
-      "trending_adds": 30144,
-      "dynasty_value_1qb": 10,
-      "dynasty_value_2qb": 16,
-      "dynasty_ecr_1qb": 297.2,
-      "dynasty_ecr_2qb": 275.5,
-      "dynasty_pos_ecr": 49.2
     },
     {
       "player_id": "11648",
@@ -11702,10 +11702,10 @@
       "depth_chart_order": 1,
       "age": 25,
       "years_exp": 2,
-      "projection": 12.86,
+      "projection": 12.97,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
-      "trending_adds": 29288
+      "trending_adds": 25860
     },
     {
       "player_id": "9482",
@@ -11726,7 +11726,7 @@
       "projection": null,
       "projection_opponent": null,
       "projection_game_id": null,
-      "trending_adds": 24093,
+      "trending_adds": 22077,
       "dynasty_value_1qb": 209,
       "dynasty_value_2qb": 198,
       "dynasty_ecr_1qb": 166.7,
@@ -11752,38 +11752,12 @@
       "projection": 6.14,
       "projection_opponent": "MIN",
       "projection_game_id": "202611320",
-      "trending_adds": 18243,
+      "trending_adds": 20529,
       "dynasty_value_1qb": 9,
       "dynasty_value_2qb": 17,
       "dynasty_ecr_1qb": 300.6,
       "dynasty_ecr_2qb": 273.2,
       "dynasty_pos_ecr": 49.3
-    },
-    {
-      "player_id": "829",
-      "full_name": "Andy Dalton",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "ATL",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 2,
-      "age": 39,
-      "years_exp": 15,
-      "projection": null,
-      "projection_opponent": null,
-      "projection_game_id": "202611302",
-      "trending_adds": 16978,
-      "dynasty_value_1qb": 2,
-      "dynasty_value_2qb": 2,
-      "dynasty_ecr_1qb": 360.5,
-      "dynasty_ecr_2qb": 368.3,
-      "dynasty_pos_ecr": 73.3
     },
     {
       "player_id": "11783",
@@ -11801,10 +11775,10 @@
       "depth_chart_order": 3,
       "age": 27,
       "years_exp": 2,
-      "projection": 6.58,
+      "projection": 6.52,
       "projection_opponent": "SEA",
       "projection_game_id": "202611330",
-      "trending_adds": 16208,
+      "trending_adds": 20464,
       "dynasty_value_1qb": 200,
       "dynasty_value_2qb": 181,
       "dynasty_ecr_1qb": 168.6,
@@ -11812,30 +11786,25 @@
       "dynasty_pos_ecr": 72.8
     },
     {
-      "player_id": "8111",
-      "full_name": "Cade Otton",
-      "position": "TE",
+      "player_id": "13603",
+      "full_name": "Gregory Desrosiers Jr.",
+      "position": "RB",
       "fantasy_positions": [
-        "TE"
+        "RB"
       ],
-      "team": "TB",
+      "team": "NYG",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 1,
-      "age": 27,
-      "years_exp": 4,
-      "projection": 5.1,
-      "projection_opponent": "LAC",
-      "projection_game_id": "202611333",
-      "trending_adds": 15606,
-      "dynasty_value_1qb": 39,
-      "dynasty_value_2qb": 43,
-      "dynasty_ecr_1qb": 237.7,
-      "dynasty_ecr_2qb": 234.2,
-      "dynasty_pos_ecr": 37.9
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "age": 25,
+      "years_exp": 0,
+      "projection": 3.85,
+      "projection_opponent": "SF",
+      "projection_game_id": "202611323",
+      "trending_adds": 19576
     },
     {
       "player_id": "19",
@@ -11856,7 +11825,7 @@
       "projection": null,
       "projection_opponent": null,
       "projection_game_id": "202611308",
-      "trending_adds": 14922,
+      "trending_adds": 18459,
       "dynasty_value_1qb": 11,
       "dynasty_value_2qb": 3,
       "dynasty_ecr_1qb": 292.7,
@@ -11864,30 +11833,82 @@
       "dynasty_pos_ecr": 53.6
     },
     {
-      "player_id": "9220",
-      "full_name": "Evan Hull",
-      "position": "RB",
+      "player_id": "829",
+      "full_name": "Andy Dalton",
+      "position": "QB",
       "fantasy_positions": [
-        "RB"
+        "QB"
       ],
-      "team": "ARI",
+      "team": "ATL",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "RB",
+      "depth_chart_position": "QB",
       "depth_chart_order": 2,
-      "age": 26,
-      "years_exp": 3,
-      "projection": 4.56,
-      "projection_opponent": "PHI",
+      "age": 39,
+      "years_exp": 15,
+      "projection": null,
+      "projection_opponent": null,
+      "projection_game_id": "202611302",
+      "trending_adds": 18132,
+      "dynasty_value_1qb": 2,
+      "dynasty_value_2qb": 2,
+      "dynasty_ecr_1qb": 360.5,
+      "dynasty_ecr_2qb": 368.3,
+      "dynasty_pos_ecr": 73.3
+    },
+    {
+      "player_id": "1339",
+      "full_name": "Zach Ertz",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 2,
+      "age": 36,
+      "years_exp": 13,
+      "projection": 4.06,
+      "projection_opponent": "ARI",
       "projection_game_id": "202611301",
-      "trending_adds": 14819,
-      "dynasty_value_1qb": 1,
-      "dynasty_value_2qb": 1,
-      "dynasty_ecr_1qb": 392.2,
-      "dynasty_ecr_2qb": 392.2,
-      "dynasty_pos_ecr": 150.5
+      "trending_adds": 17046,
+      "dynasty_value_1qb": 3,
+      "dynasty_value_2qb": 5,
+      "dynasty_ecr_1qb": 349,
+      "dynasty_ecr_2qb": 324.7,
+      "dynasty_pos_ecr": 60.7
+    },
+    {
+      "player_id": "8111",
+      "full_name": "Cade Otton",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "TB",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 1,
+      "age": 27,
+      "years_exp": 4,
+      "projection": 5.1,
+      "projection_opponent": "LAC",
+      "projection_game_id": "202611333",
+      "trending_adds": 15000,
+      "dynasty_value_1qb": 39,
+      "dynasty_value_2qb": 43,
+      "dynasty_ecr_1qb": 237.7,
+      "dynasty_ecr_2qb": 234.2,
+      "dynasty_pos_ecr": 37.9
     },
     {
       "player_id": "6039",
@@ -11908,7 +11929,7 @@
       "projection": 4.54,
       "projection_opponent": "NE",
       "projection_game_id": "202611321",
-      "trending_adds": 14058,
+      "trending_adds": 10044,
       "dynasty_value_1qb": 4,
       "dynasty_value_2qb": 10,
       "dynasty_ecr_1qb": 333.4,
@@ -11916,103 +11937,30 @@
       "dynasty_pos_ecr": 84
     },
     {
-      "player_id": "13603",
-      "full_name": "Gregory Desrosiers Jr.",
+      "player_id": "9220",
+      "full_name": "Evan Hull",
       "position": "RB",
       "fantasy_positions": [
         "RB"
       ],
-      "team": "NYG",
+      "team": "ARI",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
       "depth_chart_position": "RB",
       "depth_chart_order": 2,
-      "age": 25,
-      "years_exp": 0,
-      "projection": 3.84,
-      "projection_opponent": "SF",
-      "projection_game_id": "202611323",
-      "trending_adds": 13224
-    },
-    {
-      "player_id": "1339",
-      "full_name": "Zach Ertz",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "PHI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "age": 36,
-      "years_exp": 13,
-      "projection": 4.07,
-      "projection_opponent": "ARI",
-      "projection_game_id": "202611301",
-      "trending_adds": 9594,
-      "dynasty_value_1qb": 3,
-      "dynasty_value_2qb": 5,
-      "dynasty_ecr_1qb": 349,
-      "dynasty_ecr_2qb": 324.7,
-      "dynasty_pos_ecr": 60.7
-    },
-    {
-      "player_id": "10226",
-      "full_name": "Andrei Iosivas",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "CIN",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 3,
-      "age": 27,
-      "years_exp": 3,
-      "projection": 3.58,
-      "projection_opponent": "CLE",
-      "projection_game_id": "202611308",
-      "trending_adds": 9558,
-      "dynasty_value_1qb": 12,
-      "dynasty_value_2qb": 21,
-      "dynasty_ecr_1qb": 286.6,
-      "dynasty_ecr_2qb": 264.2,
-      "dynasty_pos_ecr": 112.6
-    },
-    {
-      "player_id": "11559",
-      "full_name": "Michael Penix Jr.",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "ATL",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "injury_body_part": "Back",
-      "practice_description": null,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 1,
       "age": 26,
-      "years_exp": 2,
-      "projection": 16.78,
-      "projection_opponent": "DET",
-      "projection_game_id": "202611302",
-      "trending_adds": 8958,
-      "dynasty_value_1qb": 212,
-      "dynasty_value_2qb": 773,
-      "dynasty_ecr_1qb": 166.1,
-      "dynasty_ecr_2qb": 111,
-      "dynasty_pos_ecr": 27.3
+      "years_exp": 3,
+      "projection": 4.6,
+      "projection_opponent": "PHI",
+      "projection_game_id": "202611301",
+      "trending_adds": 8862,
+      "dynasty_value_1qb": 1,
+      "dynasty_value_2qb": 1,
+      "dynasty_ecr_1qb": 392.2,
+      "dynasty_ecr_2qb": 392.2,
+      "dynasty_pos_ecr": 150.5
     },
     {
       "player_id": "11729",
@@ -12033,7 +11981,7 @@
       "projection": 3.93,
       "projection_opponent": "ATL",
       "projection_game_id": "202611302",
-      "trending_adds": 8624,
+      "trending_adds": 8008,
       "dynasty_value_1qb": 24,
       "dynasty_value_2qb": 30,
       "dynasty_ecr_1qb": 258.5,
@@ -12041,30 +11989,134 @@
       "dynasty_pos_ecr": 70.8
     },
     {
-      "player_id": "13282",
-      "full_name": "Jack Endries",
+      "player_id": "8172",
+      "full_name": "Greg Dulcich",
       "position": "TE",
       "fantasy_positions": [
         "TE"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 1,
+      "age": 26,
+      "years_exp": 4,
+      "projection": 3.72,
+      "projection_opponent": "DEN",
+      "projection_game_id": "202611310",
+      "trending_adds": 7878,
+      "dynasty_value_1qb": 89,
+      "dynasty_value_2qb": 80,
+      "dynasty_ecr_1qb": 203,
+      "dynasty_ecr_2qb": 207.6,
+      "dynasty_pos_ecr": 32.1
+    },
+    {
+      "player_id": "12477",
+      "full_name": "Kurtis Rourke",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "SF",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 3,
+      "age": 26,
+      "years_exp": 1,
+      "projection": null,
+      "projection_opponent": null,
+      "projection_game_id": "202611323",
+      "trending_adds": 7845,
+      "dynasty_value_1qb": 2,
+      "dynasty_value_2qb": 1,
+      "dynasty_ecr_1qb": 370.2,
+      "dynasty_ecr_2qb": 378,
+      "dynasty_pos_ecr": 83
+    },
+    {
+      "player_id": "10226",
+      "full_name": "Andrei Iosivas",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
       ],
       "team": "CIN",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "TE",
+      "depth_chart_position": "SWR",
       "depth_chart_order": 3,
-      "age": 22,
-      "years_exp": 0,
-      "projection": 1.13,
+      "age": 27,
+      "years_exp": 3,
+      "projection": 3.58,
       "projection_opponent": "CLE",
       "projection_game_id": "202611308",
-      "trending_adds": 7920,
-      "dynasty_value_1qb": 7,
-      "dynasty_value_2qb": 15,
-      "dynasty_ecr_1qb": 310.2,
-      "dynasty_ecr_2qb": 279.2,
-      "dynasty_pos_ecr": 48.6
+      "trending_adds": 7767,
+      "dynasty_value_1qb": 12,
+      "dynasty_value_2qb": 21,
+      "dynasty_ecr_1qb": 286.6,
+      "dynasty_ecr_2qb": 264.2,
+      "dynasty_pos_ecr": 112.6
+    },
+    {
+      "player_id": "9511",
+      "full_name": "Keaton Mitchell",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "age": 24,
+      "years_exp": 3,
+      "projection": 4.31,
+      "projection_opponent": "TB",
+      "projection_game_id": "202611333",
+      "trending_adds": 6561,
+      "dynasty_value_1qb": 33,
+      "dynasty_value_2qb": 42,
+      "dynasty_ecr_1qb": 245.1,
+      "dynasty_ecr_2qb": 235.1,
+      "dynasty_pos_ecr": 63.5
+    },
+    {
+      "player_id": "11559",
+      "full_name": "Michael Penix Jr.",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "ATL",
+      "status": "Active",
+      "injury_status": "Questionable",
+      "injury_body_part": "Back",
+      "practice_description": null,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 1,
+      "age": 26,
+      "years_exp": 2,
+      "projection": 16.78,
+      "projection_opponent": "DET",
+      "projection_game_id": "202611302",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 212,
+      "dynasty_value_2qb": 773,
+      "dynasty_ecr_1qb": 166.1,
+      "dynasty_ecr_2qb": 111,
+      "dynasty_pos_ecr": 27.3
     },
     {
       "player_id": "421",
@@ -12134,7 +12186,7 @@
       "depth_chart_order": 1,
       "age": 31,
       "years_exp": 8,
-      "projection": 11.76,
+      "projection": 11.6,
       "projection_opponent": "HOU",
       "projection_game_id": "202611328",
       "trending_adds": 0,
@@ -12160,7 +12212,7 @@
       "depth_chart_order": 1,
       "age": 24,
       "years_exp": 1,
-      "projection": 7.16,
+      "projection": 7.21,
       "projection_opponent": "DEN",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -12212,7 +12264,7 @@
       "depth_chart_order": 3,
       "age": 28,
       "years_exp": 4,
-      "projection": 5.65,
+      "projection": 5.61,
       "projection_opponent": "DAL",
       "projection_game_id": "202611330",
       "trending_adds": 0,
@@ -12238,7 +12290,7 @@
       "depth_chart_order": 3,
       "age": 32,
       "years_exp": 10,
-      "projection": 5.59,
+      "projection": 5.53,
       "projection_opponent": "JAX",
       "projection_game_id": "202611306",
       "trending_adds": 0,
@@ -12285,7 +12337,7 @@
       "depth_chart_order": 2,
       "age": 26,
       "years_exp": 3,
-      "projection": 5.05,
+      "projection": 5.07,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
       "trending_adds": 0,
@@ -12395,32 +12447,6 @@
       "dynasty_pos_ecr": 21.1
     },
     {
-      "player_id": "9511",
-      "full_name": "Keaton Mitchell",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "LAC",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "age": 24,
-      "years_exp": 3,
-      "projection": 4.31,
-      "projection_opponent": "TB",
-      "projection_game_id": "202611333",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 33,
-      "dynasty_value_2qb": 42,
-      "dynasty_ecr_1qb": 245.1,
-      "dynasty_ecr_2qb": 235.1,
-      "dynasty_pos_ecr": 63.5
-    },
-    {
       "player_id": "13670",
       "full_name": "Harrison Wallace III",
       "position": "WR",
@@ -12436,7 +12462,7 @@
       "depth_chart_order": 2,
       "age": 23,
       "years_exp": 0,
-      "projection": 4.27,
+      "projection": 4.3,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
       "trending_adds": 0
@@ -12535,7 +12561,7 @@
       "depth_chart_order": 4,
       "age": 24,
       "years_exp": 1,
-      "projection": 3.68,
+      "projection": 3.66,
       "projection_opponent": "WAS",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -12544,32 +12570,6 @@
       "dynasty_ecr_1qb": 371,
       "dynasty_ecr_2qb": 371,
       "dynasty_pos_ecr": 180
-    },
-    {
-      "player_id": "8172",
-      "full_name": "Greg Dulcich",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "MIA",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 1,
-      "age": 26,
-      "years_exp": 4,
-      "projection": 3.67,
-      "projection_opponent": "DEN",
-      "projection_game_id": "202611310",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 89,
-      "dynasty_value_2qb": 80,
-      "dynasty_ecr_1qb": 203,
-      "dynasty_ecr_2qb": 207.6,
-      "dynasty_pos_ecr": 32.1
     },
     {
       "player_id": "6853",
@@ -12587,7 +12587,7 @@
       "depth_chart_order": 3,
       "age": 30,
       "years_exp": 6,
-      "projection": 3.65,
+      "projection": 3.63,
       "projection_opponent": "TEN",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -12691,7 +12691,7 @@
       "depth_chart_order": 4,
       "age": 24,
       "years_exp": 3,
-      "projection": 3.44,
+      "projection": 3.47,
       "projection_opponent": "MIA",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -13040,32 +13040,6 @@
       "dynasty_pos_ecr": 54.8
     },
     {
-      "player_id": "13411",
-      "full_name": "Zavion Thomas",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "CHI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 4,
-      "age": 22,
-      "years_exp": 0,
-      "projection": 2.53,
-      "projection_opponent": "JAX",
-      "projection_game_id": "202611306",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 16,
-      "dynasty_value_2qb": 26,
-      "dynasty_ecr_1qb": 276.6,
-      "dynasty_ecr_2qb": 255.4,
-      "dynasty_pos_ecr": 130
-    },
-    {
       "player_id": "13338",
       "full_name": "Kevin Coleman Jr.",
       "position": "WR",
@@ -13081,7 +13055,7 @@
       "depth_chart_order": 3,
       "age": 23,
       "years_exp": 0,
-      "projection": 2.52,
+      "projection": 2.55,
       "projection_opponent": "DEN",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -13090,6 +13064,32 @@
       "dynasty_ecr_1qb": 232.4,
       "dynasty_ecr_2qb": 232.8,
       "dynasty_pos_ecr": 93.2
+    },
+    {
+      "player_id": "13411",
+      "full_name": "Zavion Thomas",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "CHI",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 4,
+      "age": 22,
+      "years_exp": 0,
+      "projection": 2.51,
+      "projection_opponent": "JAX",
+      "projection_game_id": "202611306",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 16,
+      "dynasty_value_2qb": 26,
+      "dynasty_ecr_1qb": 276.6,
+      "dynasty_ecr_2qb": 255.4,
+      "dynasty_pos_ecr": 130
     },
     {
       "player_id": "12497",
@@ -13107,7 +13107,7 @@
       "depth_chart_order": 4,
       "age": 24,
       "years_exp": 1,
-      "projection": 2.46,
+      "projection": 2.44,
       "projection_opponent": "DAL",
       "projection_game_id": "202611330",
       "trending_adds": 0,
@@ -13133,7 +13133,7 @@
       "depth_chart_order": 2,
       "age": 29,
       "years_exp": 6,
-      "projection": 2.34,
+      "projection": 2.36,
       "projection_opponent": "MIA",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -13237,7 +13237,7 @@
       "depth_chart_order": null,
       "age": 27,
       "years_exp": 5,
-      "projection": 2.09,
+      "projection": 2.08,
       "projection_opponent": "WAS",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -13246,53 +13246,6 @@
       "dynasty_ecr_1qb": 372.7,
       "dynasty_ecr_2qb": 372.7,
       "dynasty_pos_ecr": 131
-    },
-    {
-      "player_id": "6451",
-      "full_name": "Stephen Carlson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "CHI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "age": 29,
-      "years_exp": 7,
-      "projection": 2.09,
-      "projection_opponent": "JAX",
-      "projection_game_id": "202611306",
-      "trending_adds": 0
-    },
-    {
-      "player_id": "13408",
-      "full_name": "Tanner Koziol",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "JAX",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "age": 22,
-      "years_exp": 0,
-      "projection": 2.09,
-      "projection_opponent": "CHI",
-      "projection_game_id": "202611306",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 10,
-      "dynasty_value_2qb": 18,
-      "dynasty_ecr_1qb": 294,
-      "dynasty_ecr_2qb": 270.2,
-      "dynasty_pos_ecr": 47
     },
     {
       "player_id": "12670",
@@ -13321,30 +13274,51 @@
       "dynasty_pos_ecr": 137.2
     },
     {
-      "player_id": "11643",
-      "full_name": "Jaylen Wright",
-      "position": "RB",
+      "player_id": "6451",
+      "full_name": "Stephen Carlson",
+      "position": "TE",
       "fantasy_positions": [
-        "RB"
+        "TE"
       ],
-      "team": "MIA",
+      "team": "CHI",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "RB",
+      "depth_chart_position": "TE",
       "depth_chart_order": 2,
-      "age": 23,
-      "years_exp": 2,
-      "projection": 1.95,
-      "projection_opponent": "DEN",
-      "projection_game_id": "202611310",
+      "age": 29,
+      "years_exp": 7,
+      "projection": 2.07,
+      "projection_opponent": "JAX",
+      "projection_game_id": "202611306",
+      "trending_adds": 0
+    },
+    {
+      "player_id": "13408",
+      "full_name": "Tanner Koziol",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "JAX",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 2,
+      "age": 22,
+      "years_exp": 0,
+      "projection": 2.06,
+      "projection_opponent": "CHI",
+      "projection_game_id": "202611306",
       "trending_adds": 0,
-      "dynasty_value_1qb": 20,
-      "dynasty_value_2qb": 26,
-      "dynasty_ecr_1qb": 267.2,
-      "dynasty_ecr_2qb": 255.9,
-      "dynasty_pos_ecr": 70
+      "dynasty_value_1qb": 10,
+      "dynasty_value_2qb": 18,
+      "dynasty_ecr_1qb": 294,
+      "dynasty_ecr_2qb": 270.2,
+      "dynasty_pos_ecr": 47
     },
     {
       "player_id": "13297",
@@ -13362,7 +13336,7 @@
       "depth_chart_order": 3,
       "age": 22,
       "years_exp": 0,
-      "projection": 1.94,
+      "projection": 1.95,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
       "trending_adds": 0,
@@ -13371,6 +13345,32 @@
       "dynasty_ecr_1qb": 344.5,
       "dynasty_ecr_2qb": 344.5,
       "dynasty_pos_ecr": 153.5
+    },
+    {
+      "player_id": "11643",
+      "full_name": "Jaylen Wright",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "age": 23,
+      "years_exp": 2,
+      "projection": 1.93,
+      "projection_opponent": "DEN",
+      "projection_game_id": "202611310",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 20,
+      "dynasty_value_2qb": 26,
+      "dynasty_ecr_1qb": 267.2,
+      "dynasty_ecr_2qb": 255.9,
+      "dynasty_pos_ecr": 70
     },
     {
       "player_id": "12544",
@@ -13388,7 +13388,7 @@
       "depth_chart_order": 3,
       "age": 22,
       "years_exp": 1,
-      "projection": 1.92,
+      "projection": 1.9,
       "projection_opponent": "CHI",
       "projection_game_id": "202611306",
       "trending_adds": 0,
@@ -13425,6 +13425,32 @@
       "dynasty_pos_ecr": 162.5
     },
     {
+      "player_id": "8194",
+      "full_name": "Jashaun Corbin",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "DAL",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "age": 26,
+      "years_exp": 4,
+      "projection": 1.8,
+      "projection_opponent": "SEA",
+      "projection_game_id": "202611330",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 0,
+      "dynasty_value_2qb": 0,
+      "dynasty_ecr_1qb": 441.2,
+      "dynasty_ecr_2qb": 441.2,
+      "dynasty_pos_ecr": 199.5
+    },
+    {
       "player_id": "4144",
       "full_name": "Jonnu Smith",
       "position": "TE",
@@ -13451,32 +13477,6 @@
       "dynasty_pos_ecr": 61.5
     },
     {
-      "player_id": "8194",
-      "full_name": "Jashaun Corbin",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "DAL",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "age": 26,
-      "years_exp": 4,
-      "projection": 1.78,
-      "projection_opponent": "SEA",
-      "projection_game_id": "202611330",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 0,
-      "dynasty_value_2qb": 0,
-      "dynasty_ecr_1qb": 441.2,
-      "dynasty_ecr_2qb": 441.2,
-      "dynasty_pos_ecr": 199.5
-    },
-    {
       "player_id": "5985",
       "full_name": "Foster Moreau",
       "position": "TE",
@@ -13492,7 +13492,7 @@
       "depth_chart_order": 2,
       "age": 29,
       "years_exp": 7,
-      "projection": 1.76,
+      "projection": 1.74,
       "projection_opponent": "PIT",
       "projection_game_id": "202611328",
       "trending_adds": 0,
@@ -13518,7 +13518,7 @@
       "depth_chart_order": 5,
       "age": 23,
       "years_exp": 2,
-      "projection": 1.66,
+      "projection": 1.68,
       "projection_opponent": "MIA",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -13544,7 +13544,7 @@
       "depth_chart_order": 2,
       "age": 26,
       "years_exp": 3,
-      "projection": 1.63,
+      "projection": 1.64,
       "projection_opponent": "CIN",
       "projection_game_id": "202611308",
       "trending_adds": 0
@@ -13565,7 +13565,7 @@
       "depth_chart_order": 3,
       "age": 29,
       "years_exp": 5,
-      "projection": 1.61,
+      "projection": 1.6,
       "projection_opponent": "TEN",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -13591,7 +13591,7 @@
       "depth_chart_order": null,
       "age": 31,
       "years_exp": 9,
-      "projection": 1.53,
+      "projection": 1.54,
       "projection_opponent": "PHI",
       "projection_game_id": "202611301",
       "trending_adds": 0,
@@ -13675,32 +13675,6 @@
       "dynasty_pos_ecr": 84.5
     },
     {
-      "player_id": "4189",
-      "full_name": "Eric Saubert",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "SEA",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "age": 32,
-      "years_exp": 9,
-      "projection": 1.42,
-      "projection_opponent": "DAL",
-      "projection_game_id": "202611330",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 1,
-      "dynasty_value_2qb": 1,
-      "dynasty_ecr_1qb": 405.8,
-      "dynasty_ecr_2qb": 390.5,
-      "dynasty_pos_ecr": 117.5
-    },
-    {
       "player_id": "13075",
       "full_name": "Myles Price",
       "position": "WR",
@@ -13722,6 +13696,32 @@
       "trending_adds": 0
     },
     {
+      "player_id": "4189",
+      "full_name": "Eric Saubert",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "SEA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 2,
+      "age": 32,
+      "years_exp": 9,
+      "projection": 1.41,
+      "projection_opponent": "DAL",
+      "projection_game_id": "202611330",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 1,
+      "dynasty_value_2qb": 1,
+      "dynasty_ecr_1qb": 405.8,
+      "dynasty_ecr_2qb": 390.5,
+      "dynasty_pos_ecr": 117.5
+    },
+    {
       "player_id": "8225",
       "full_name": "Daniel Bellinger",
       "position": "TE",
@@ -13737,7 +13737,7 @@
       "depth_chart_order": 2,
       "age": 26,
       "years_exp": 4,
-      "projection": 1.4,
+      "projection": 1.39,
       "projection_opponent": "WAS",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -13746,6 +13746,32 @@
       "dynasty_ecr_1qb": 372,
       "dynasty_ecr_2qb": 356.7,
       "dynasty_pos_ecr": 83.7
+    },
+    {
+      "player_id": "8117",
+      "full_name": "Jalen Tolbert",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 4,
+      "age": 27,
+      "years_exp": 4,
+      "projection": 1.34,
+      "projection_opponent": "DEN",
+      "projection_game_id": "202611310",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 6,
+      "dynasty_value_2qb": 6,
+      "dynasty_ecr_1qb": 321,
+      "dynasty_ecr_2qb": 315,
+      "dynasty_pos_ecr": 159
     },
     {
       "player_id": "7842",
@@ -13772,32 +13798,6 @@
       "dynasty_ecr_1qb": 393.3,
       "dynasty_ecr_2qb": 378,
       "dynasty_pos_ecr": 105
-    },
-    {
-      "player_id": "8117",
-      "full_name": "Jalen Tolbert",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "MIA",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 4,
-      "age": 27,
-      "years_exp": 4,
-      "projection": 1.32,
-      "projection_opponent": "DEN",
-      "projection_game_id": "202611310",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 6,
-      "dynasty_value_2qb": 6,
-      "dynasty_ecr_1qb": 321,
-      "dynasty_ecr_2qb": 315,
-      "dynasty_pos_ecr": 159
     },
     {
       "player_id": "11439",
@@ -13841,7 +13841,7 @@
       "depth_chart_order": 4,
       "age": 25,
       "years_exp": 2,
-      "projection": 1.23,
+      "projection": 1.22,
       "projection_opponent": "HOU",
       "projection_game_id": "202611328",
       "trending_adds": 0
@@ -13914,10 +13914,36 @@
       "depth_chart_order": 3,
       "age": 27,
       "years_exp": 3,
-      "projection": 1.16,
+      "projection": 1.18,
       "projection_opponent": "MIA",
       "projection_game_id": "202611310",
       "trending_adds": 0
+    },
+    {
+      "player_id": "13282",
+      "full_name": "Jack Endries",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "CIN",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 3,
+      "age": 22,
+      "years_exp": 0,
+      "projection": 1.13,
+      "projection_opponent": "CLE",
+      "projection_game_id": "202611308",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 7,
+      "dynasty_value_2qb": 15,
+      "dynasty_ecr_1qb": 310.2,
+      "dynasty_ecr_2qb": 279.2,
+      "dynasty_pos_ecr": 48.6
     },
     {
       "player_id": "11597",
@@ -14019,6 +14045,32 @@
       "dynasty_pos_ecr": 135.5
     },
     {
+      "player_id": "8143",
+      "full_name": "Jerome Ford",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "ARI",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "age": 27,
+      "years_exp": 4,
+      "projection": 0.96,
+      "projection_opponent": "PHI",
+      "projection_game_id": "202611301",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 7,
+      "dynasty_value_2qb": 15,
+      "dynasty_ecr_1qb": 313,
+      "dynasty_ecr_2qb": 279.5,
+      "dynasty_pos_ecr": 87.8
+    },
+    {
       "player_id": "11575",
       "full_name": "Ray Davis",
       "position": "RB",
@@ -14043,32 +14095,6 @@
       "dynasty_ecr_1qb": 242.9,
       "dynasty_ecr_2qb": 238.1,
       "dynasty_pos_ecr": 64.2
-    },
-    {
-      "player_id": "8143",
-      "full_name": "Jerome Ford",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "ARI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "age": 27,
-      "years_exp": 4,
-      "projection": 0.95,
-      "projection_opponent": "PHI",
-      "projection_game_id": "202611301",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 7,
-      "dynasty_value_2qb": 15,
-      "dynasty_ecr_1qb": 313,
-      "dynasty_ecr_2qb": 279.5,
-      "dynasty_pos_ecr": 87.8
     },
     {
       "player_id": "7608",
@@ -14138,7 +14164,7 @@
       "depth_chart_order": 2,
       "age": 24,
       "years_exp": 2,
-      "projection": 0.93,
+      "projection": 0.92,
       "projection_opponent": "TEN",
       "projection_game_id": "202611334",
       "trending_adds": 0,
@@ -14237,7 +14263,7 @@
       "depth_chart_order": 3,
       "age": 28,
       "years_exp": 3,
-      "projection": 0.82,
+      "projection": 0.81,
       "projection_opponent": "SEA",
       "projection_game_id": "202611330",
       "trending_adds": 0,
@@ -14263,7 +14289,7 @@
       "depth_chart_order": 4,
       "age": 23,
       "years_exp": 0,
-      "projection": 0.8,
+      "projection": 0.79,
       "projection_opponent": "CHI",
       "projection_game_id": "202611306",
       "trending_adds": 0
@@ -14284,7 +14310,7 @@
       "depth_chart_order": 3,
       "age": 27,
       "years_exp": 5,
-      "projection": 0.79,
+      "projection": 0.78,
       "projection_opponent": "CHI",
       "projection_game_id": "202611306",
       "trending_adds": 0
@@ -14342,6 +14368,32 @@
       "dynasty_pos_ecr": 99
     },
     {
+      "player_id": "12715",
+      "full_name": "Thomas Fidone II",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "NYG",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 3,
+      "age": 24,
+      "years_exp": 1,
+      "projection": 0.76,
+      "projection_opponent": "SF",
+      "projection_game_id": "202611323",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 3,
+      "dynasty_value_2qb": 6,
+      "dynasty_ecr_1qb": 343,
+      "dynasty_ecr_2qb": 318,
+      "dynasty_pos_ecr": 61.7
+    },
+    {
       "player_id": "4314",
       "full_name": "Johnny Mundt",
       "position": "TE",
@@ -14394,32 +14446,6 @@
       "dynasty_pos_ecr": 95.5
     },
     {
-      "player_id": "12715",
-      "full_name": "Thomas Fidone II",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "NYG",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 3,
-      "age": 24,
-      "years_exp": 1,
-      "projection": 0.75,
-      "projection_opponent": "SF",
-      "projection_game_id": "202611323",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 3,
-      "dynasty_value_2qb": 6,
-      "dynasty_ecr_1qb": 343,
-      "dynasty_ecr_2qb": 318,
-      "dynasty_pos_ecr": 61.7
-    },
-    {
       "player_id": "13307",
       "full_name": "Marlin Klein",
       "position": "TE",
@@ -14435,7 +14461,7 @@
       "depth_chart_order": 3,
       "age": 24,
       "years_exp": 0,
-      "projection": 0.73,
+      "projection": 0.72,
       "projection_opponent": "PIT",
       "projection_game_id": "202611328",
       "trending_adds": 0,
@@ -14472,6 +14498,32 @@
       "dynasty_pos_ecr": 103.5
     },
     {
+      "player_id": "13434",
+      "full_name": "Will Kacmarek",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 2,
+      "age": 23,
+      "years_exp": 0,
+      "projection": 0.64,
+      "projection_opponent": "DEN",
+      "projection_game_id": "202611310",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 2,
+      "dynasty_value_2qb": 3,
+      "dynasty_ecr_1qb": 362.6,
+      "dynasty_ecr_2qb": 347.3,
+      "dynasty_pos_ecr": 74.3
+    },
+    {
       "player_id": "11911",
       "full_name": "Jeshaun Jones",
       "position": "WR",
@@ -14491,32 +14543,6 @@
       "projection_opponent": "CAR",
       "projection_game_id": "202611320",
       "trending_adds": 0
-    },
-    {
-      "player_id": "13434",
-      "full_name": "Will Kacmarek",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "MIA",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "age": 23,
-      "years_exp": 0,
-      "projection": 0.63,
-      "projection_opponent": "DEN",
-      "projection_game_id": "202611310",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 2,
-      "dynasty_value_2qb": 3,
-      "dynasty_ecr_1qb": 362.6,
-      "dynasty_ecr_2qb": 347.3,
-      "dynasty_pos_ecr": 74.3
     },
     {
       "player_id": "7075",
@@ -14555,7 +14581,7 @@
       "depth_chart_order": 4,
       "age": 24,
       "years_exp": 0,
-      "projection": 0.6,
+      "projection": 0.61,
       "projection_opponent": "DEN",
       "projection_game_id": "202611310",
       "trending_adds": 0
@@ -14623,7 +14649,7 @@
       "depth_chart_order": 3,
       "age": 24,
       "years_exp": 1,
-      "projection": 0.59,
+      "projection": 0.58,
       "projection_opponent": "CLE",
       "projection_game_id": "202611308",
       "trending_adds": 0,
@@ -14649,7 +14675,7 @@
       "depth_chart_order": 3,
       "age": 23,
       "years_exp": 0,
-      "projection": 0.58,
+      "projection": 0.57,
       "projection_opponent": "DEN",
       "projection_game_id": "202611310",
       "trending_adds": 0,
@@ -14722,7 +14748,7 @@
       "depth_chart_order": 5,
       "age": 24,
       "years_exp": 1,
-      "projection": 0.5,
+      "projection": 0.49,
       "projection_opponent": "JAX",
       "projection_game_id": "202611306",
       "trending_adds": 0
@@ -14749,6 +14775,27 @@
       "trending_adds": 0
     },
     {
+      "player_id": "5938",
+      "full_name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DEN",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 6,
+      "age": 28,
+      "years_exp": 7,
+      "projection": 0.46,
+      "projection_opponent": "MIA",
+      "projection_game_id": "202611310",
+      "trending_adds": 0
+    },
+    {
       "player_id": "13013",
       "full_name": "Mark Redman",
       "position": "TE",
@@ -14770,25 +14817,30 @@
       "trending_adds": 0
     },
     {
-      "player_id": "5938",
-      "full_name": "Lil'Jordan Humphrey",
+      "player_id": "11306",
+      "full_name": "Xavier Gipson",
       "position": "WR",
       "fantasy_positions": [
         "WR"
       ],
-      "team": "DEN",
+      "team": "NYG",
       "status": "Active",
       "injury_status": null,
       "injury_body_part": null,
       "practice_description": null,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 6,
-      "age": 28,
-      "years_exp": 7,
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 4,
+      "age": 25,
+      "years_exp": 3,
       "projection": 0.45,
-      "projection_opponent": "MIA",
-      "projection_game_id": "202611310",
-      "trending_adds": 0
+      "projection_opponent": "SF",
+      "projection_game_id": "202611323",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 1,
+      "dynasty_value_2qb": 1,
+      "dynasty_ecr_1qb": 416.5,
+      "dynasty_ecr_2qb": 416.5,
+      "dynasty_pos_ecr": 225.5
     },
     {
       "player_id": "12062",
@@ -14862,32 +14914,6 @@
       "dynasty_ecr_1qb": 367,
       "dynasty_ecr_2qb": 367,
       "dynasty_pos_ecr": 176
-    },
-    {
-      "player_id": "11306",
-      "full_name": "Xavier Gipson",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "NYG",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 4,
-      "age": 25,
-      "years_exp": 3,
-      "projection": 0.44,
-      "projection_opponent": "SF",
-      "projection_game_id": "202611323",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 1,
-      "dynasty_value_2qb": 1,
-      "dynasty_ecr_1qb": 416.5,
-      "dynasty_ecr_2qb": 416.5,
-      "dynasty_pos_ecr": 225.5
     },
     {
       "player_id": "11616",
@@ -15313,27 +15339,6 @@
       "dynasty_pos_ecr": 181.5
     },
     {
-      "player_id": "13200",
-      "full_name": "Max Hurleman",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "PIT",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "SWR",
-      "depth_chart_order": 5,
-      "age": 25,
-      "years_exp": 1,
-      "projection": 0.23,
-      "projection_opponent": "HOU",
-      "projection_game_id": "202611328",
-      "trending_adds": 0
-    },
-    {
       "player_id": "13151",
       "full_name": "Nick Kallerup",
       "position": "TE",
@@ -15379,6 +15384,27 @@
       "dynasty_ecr_1qb": 336,
       "dynasty_ecr_2qb": 300.4,
       "dynasty_pos_ecr": 58.4
+    },
+    {
+      "player_id": "13200",
+      "full_name": "Max Hurleman",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "PIT",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "SWR",
+      "depth_chart_order": 5,
+      "age": 25,
+      "years_exp": 1,
+      "projection": 0.22,
+      "projection_opponent": "HOU",
+      "projection_game_id": "202611328",
+      "trending_adds": 0
     },
     {
       "player_id": "8170",
@@ -15428,6 +15454,32 @@
       "trending_adds": 0
     },
     {
+      "player_id": "13577",
+      "full_name": "Dallen Bentley",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "DEN",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "practice_description": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 4,
+      "age": 25,
+      "years_exp": 0,
+      "projection": 0.19,
+      "projection_opponent": "MIA",
+      "projection_game_id": "202611310",
+      "trending_adds": 0,
+      "dynasty_value_1qb": 2,
+      "dynasty_value_2qb": 3,
+      "dynasty_ecr_1qb": 359.1,
+      "dynasty_ecr_2qb": 349,
+      "dynasty_pos_ecr": 70.8
+    },
+    {
       "player_id": "7535",
       "full_name": "Hunter Long",
       "position": "TE",
@@ -15452,32 +15504,6 @@
       "dynasty_ecr_1qb": 373.8,
       "dynasty_ecr_2qb": 358.5,
       "dynasty_pos_ecr": 85.5
-    },
-    {
-      "player_id": "13577",
-      "full_name": "Dallen Bentley",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "DEN",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 4,
-      "age": 25,
-      "years_exp": 0,
-      "projection": 0.18,
-      "projection_opponent": "MIA",
-      "projection_game_id": "202611310",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 2,
-      "dynasty_value_2qb": 3,
-      "dynasty_ecr_1qb": 359.1,
-      "dynasty_ecr_2qb": 349,
-      "dynasty_pos_ecr": 70.8
     },
     {
       "player_id": "8523",
@@ -46146,32 +46172,6 @@
       "trending_adds": 0
     },
     {
-      "player_id": "12477",
-      "full_name": "Kurtis Rourke",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "SF",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "practice_description": null,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 3,
-      "age": 26,
-      "years_exp": 1,
-      "projection": null,
-      "projection_opponent": null,
-      "projection_game_id": "202611323",
-      "trending_adds": 0,
-      "dynasty_value_1qb": 2,
-      "dynasty_value_2qb": 1,
-      "dynasty_ecr_1qb": 370.2,
-      "dynasty_ecr_2qb": 378,
-      "dynasty_pos_ecr": 83
-    },
-    {
       "player_id": "8435",
       "full_name": "Kwamie Lassiter",
       "position": "WR",
@@ -69323,10 +69323,10 @@
           "adds": {
             "11637": 6
           },
-          "drops": null,
           "consenter_ids": [
             6
           ],
+          "drops": null,
           "roster_ids": [
             6
           ],
@@ -69351,10 +69351,10 @@
           "adds": {
             "11637": 10
           },
-          "drops": null,
           "consenter_ids": [
             10
           ],
+          "drops": null,
           "roster_ids": [
             10
           ],
@@ -69379,12 +69379,12 @@
           "adds": {
             "11577": 10
           },
-          "drops": {
-            "12483": 10
-          },
           "consenter_ids": [
             10
           ],
+          "drops": {
+            "12483": 10
+          },
           "roster_ids": [
             10
           ],
@@ -69409,10 +69409,10 @@
           "adds": {
             "11637": 2
           },
-          "drops": null,
           "consenter_ids": [
             2
           ],
+          "drops": null,
           "roster_ids": [
             2
           ],
@@ -69437,10 +69437,10 @@
           "adds": {
             "7039": 8
           },
-          "drops": null,
           "consenter_ids": [
             8
           ],
+          "drops": null,
           "roster_ids": [
             8
           ],
@@ -69465,10 +69465,10 @@
           "adds": {
             "13264": 8
           },
-          "drops": null,
           "consenter_ids": [
             8
           ],
+          "drops": null,
           "roster_ids": [
             8
           ],
@@ -69493,10 +69493,10 @@
           "adds": {
             "11577": 8
           },
-          "drops": null,
           "consenter_ids": [
             8
           ],
+          "drops": null,
           "roster_ids": [
             8
           ],
@@ -69521,12 +69521,12 @@
           "adds": {
             "11637": 8
           },
-          "drops": {
-            "7600": 8
-          },
           "consenter_ids": [
             8
           ],
+          "drops": {
+            "7600": 8
+          },
           "roster_ids": [
             8
           ],
@@ -69551,12 +69551,12 @@
           "adds": {
             "4018": 11
           },
-          "drops": {
-            "8161": 11
-          },
           "consenter_ids": [
             11
           ],
+          "drops": {
+            "8161": 11
+          },
           "roster_ids": [
             11
           ],
@@ -69581,12 +69581,12 @@
           "adds": {
             "1166": 6
           },
-          "drops": {
-            "5870": 6
-          },
           "consenter_ids": [
             6
           ],
+          "drops": {
+            "5870": 6
+          },
           "roster_ids": [
             6
           ],
@@ -69611,10 +69611,10 @@
           "adds": {
             "8210": 9
           },
-          "drops": null,
           "consenter_ids": [
             9
           ],
+          "drops": null,
           "roster_ids": [
             9
           ],
@@ -69639,10 +69639,10 @@
           "adds": {
             "9504": 9
           },
-          "drops": null,
           "consenter_ids": [
             9
           ],
+          "drops": null,
           "roster_ids": [
             9
           ],
@@ -69667,10 +69667,10 @@
           "adds": {
             "5849": 4
           },
-          "drops": null,
           "consenter_ids": [
             4
           ],
+          "drops": null,
           "roster_ids": [
             4
           ],
@@ -69695,10 +69695,10 @@
           "adds": {
             "3321": 5
           },
-          "drops": null,
           "consenter_ids": [
             5
           ],
+          "drops": null,
           "roster_ids": [
             5
           ],
@@ -69723,10 +69723,10 @@
           "adds": {
             "5849": 5
           },
-          "drops": null,
           "consenter_ids": [
             5
           ],
+          "drops": null,
           "roster_ids": [
             5
           ],
@@ -69751,10 +69751,10 @@
           "adds": {
             "4993": 5
           },
-          "drops": null,
           "consenter_ids": [
             5
           ],
+          "drops": null,
           "roster_ids": [
             5
           ],
@@ -69779,12 +69779,12 @@
           "adds": {
             "2505": 2
           },
-          "drops": {
-            "12487": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "12487": 2
+          },
           "roster_ids": [
             2
           ],
@@ -70499,12 +70499,12 @@
           "creator": "855938598745260032",
           "transaction_id": "1418424517050527744",
           "adds": null,
-          "drops": {
-            "7600": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "7600": 2
+          },
           "roster_ids": [
             2
           ],
@@ -70522,12 +70522,12 @@
           "creator": "855938598745260032",
           "transaction_id": "1418424445407592448",
           "adds": null,
-          "drops": {
-            "9486": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "9486": 2
+          },
           "roster_ids": [
             2
           ],
@@ -70552,10 +70552,10 @@
           "adds": {
             "4147": 11
           },
-          "drops": null,
           "consenter_ids": [
             11
           ],
+          "drops": null,
           "roster_ids": [
             11
           ],
@@ -70580,12 +70580,12 @@
           "adds": {
             "9501": 10
           },
-          "drops": {
-            "11626": 10
-          },
           "consenter_ids": [
             10
           ],
+          "drops": {
+            "11626": 10
+          },
           "roster_ids": [
             10
           ],
@@ -70623,14 +70623,14 @@
             "11620": 2,
             "12533": 2
           },
-          "drops": {
-            "11620": 1,
-            "12533": 1
-          },
           "consenter_ids": [
             1,
             2
           ],
+          "drops": {
+            "11620": 1,
+            "12533": 1
+          },
           "roster_ids": [
             1,
             2
@@ -70656,10 +70656,10 @@
           "adds": {
             "96": 11
           },
-          "drops": null,
           "consenter_ids": [
             11
           ],
+          "drops": null,
           "roster_ids": [
             11
           ],
@@ -70677,12 +70677,12 @@
           "creator": "857793152063488000",
           "transaction_id": "1416605849807323136",
           "adds": null,
-          "drops": {
-            "4018": 11
-          },
           "consenter_ids": [
             11
           ],
+          "drops": {
+            "4018": 11
+          },
           "roster_ids": [
             11
           ],
@@ -70707,12 +70707,12 @@
           "adds": {
             "7600": 2
           },
-          "drops": {
-            "11630": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "11630": 2
+          },
           "roster_ids": [
             2
           ],
@@ -70737,12 +70737,12 @@
           "adds": {
             "7528": 10
           },
-          "drops": {
-            "11577": 10
-          },
           "consenter_ids": [
             10
           ],
+          "drops": {
+            "11577": 10
+          },
           "roster_ids": [
             10
           ],
@@ -70772,10 +70772,10 @@
           "adds": {
             "13424": 8
           },
+          "drops": null,
           "consenter_ids": [
             8
           ],
-          "drops": null,
           "roster_ids": [
             8
           ],
@@ -70793,12 +70793,12 @@
           "creator": "857806656652947456",
           "transaction_id": "1420645729927495680",
           "adds": null,
-          "consenter_ids": [
-            12
-          ],
           "drops": {
             "9508": 12
           },
+          "consenter_ids": [
+            12
+          ],
           "roster_ids": [
             12
           ],
@@ -70823,12 +70823,12 @@
           "adds": {
             "8161": 11
           },
-          "consenter_ids": [
-            11
-          ],
           "drops": {
             "13405": 11
           },
+          "consenter_ids": [
+            11
+          ],
           "roster_ids": [
             11
           ],
@@ -70853,12 +70853,12 @@
           "adds": {
             "13424": 6
           },
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "4039": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -70883,12 +70883,12 @@
           "adds": {
             "13150": 5
           },
-          "consenter_ids": [
-            5
-          ],
           "drops": {
             "8111": 5
           },
+          "consenter_ids": [
+            5
+          ],
           "roster_ids": [
             5
           ],
@@ -70906,12 +70906,12 @@
           "creator": "855955157790355456",
           "transaction_id": "1419834710019850240",
           "adds": null,
-          "consenter_ids": [
-            6
-          ],
           "drops": {
             "3634": 6
           },
+          "consenter_ids": [
+            6
+          ],
           "roster_ids": [
             6
           ],
@@ -70936,10 +70936,10 @@
           "adds": {
             "12491": 1
           },
+          "drops": null,
           "consenter_ids": [
             1
           ],
-          "drops": null,
           "roster_ids": [
             1
           ],
@@ -70969,12 +70969,12 @@
           "adds": {
             "6130": 9
           },
-          "drops": {
-            "4454": 9
-          },
           "consenter_ids": [
             9
           ],
+          "drops": {
+            "4454": 9
+          },
           "roster_ids": [
             9
           ],
@@ -70999,10 +70999,10 @@
           "adds": {
             "11783": 2
           },
-          "drops": null,
           "consenter_ids": [
             2
           ],
+          "drops": null,
           "roster_ids": [
             2
           ],
@@ -71020,12 +71020,12 @@
           "creator": "855938598745260032",
           "transaction_id": "1421893782571335680",
           "adds": null,
-          "drops": {
-            "8129": 2
-          },
           "consenter_ids": [
             2
           ],
+          "drops": {
+            "8129": 2
+          },
           "roster_ids": [
             2
           ],
@@ -71050,10 +71050,10 @@
           "adds": {
             "7600": 8
           },
-          "drops": null,
           "consenter_ids": [
             8
           ],
+          "drops": null,
           "roster_ids": [
             8
           ],
@@ -71078,12 +71078,12 @@
           "adds": {
             "8122": 1
           },
-          "drops": {
-            "12491": 1
-          },
           "consenter_ids": [
             1
           ],
+          "drops": {
+            "12491": 1
+          },
           "roster_ids": [
             1
           ],
@@ -71363,12 +71363,12 @@
           "adds": {
             "12492": 4
           },
-          "consenter_ids": [
-            4
-          ],
           "drops": {
             "9511": 4
           },
+          "consenter_ids": [
+            4
+          ],
           "roster_ids": [
             4
           ],
@@ -71386,12 +71386,12 @@
           "creator": "855940272964624384",
           "transaction_id": "1428613364782727168",
           "adds": null,
-          "consenter_ids": [
-            4
-          ],
           "drops": {
             "9757": 4
           },
+          "consenter_ids": [
+            4
+          ],
           "roster_ids": [
             4
           ],
@@ -71416,10 +71416,10 @@
           "adds": {
             "12492": 2
           },
+          "drops": null,
           "consenter_ids": [
             2
           ],
-          "drops": null,
           "roster_ids": [
             2
           ],
@@ -71444,12 +71444,12 @@
           "adds": {
             "10218": 8
           },
-          "consenter_ids": [
-            8
-          ],
           "drops": {
             "12491": 8
           },
+          "consenter_ids": [
+            8
+          ],
           "roster_ids": [
             8
           ],
@@ -71474,12 +71474,12 @@
           "adds": {
             "12499": 5
           },
-          "consenter_ids": [
-            5
-          ],
           "drops": {
             "3321": 5
           },
+          "consenter_ids": [
+            5
+          ],
           "roster_ids": [
             5
           ],
@@ -71504,10 +71504,10 @@
           "adds": {
             "5995": 6
           },
+          "drops": null,
           "consenter_ids": [
             6
           ],
-          "drops": null,
           "roster_ids": [
             6
           ],
@@ -71532,10 +71532,10 @@
           "adds": {
             "12718": 2
           },
+          "drops": null,
           "consenter_ids": [
             2
           ],
-          "drops": null,
           "roster_ids": [
             2
           ],
@@ -71560,10 +71560,10 @@
           "adds": {
             "11762": 2
           },
+          "drops": null,
           "consenter_ids": [
             2
           ],
-          "drops": null,
           "roster_ids": [
             2
           ],
@@ -71588,10 +71588,10 @@
           "adds": {
             "12492": 2
           },
+          "drops": null,
           "consenter_ids": [
             2
           ],
-          "drops": null,
           "roster_ids": [
             2
           ],
