@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:27:06.277Z",
+  "generated_at": "2026-12-23T10:12:32.963Z",
   "league": {
     "name": "Mettlers ",
     "season": "2026",
@@ -36,7 +36,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 8.6,
-      "adds": 34482,
+      "adds": 38910,
       "value": 354,
       "ecr": 144.2
     },
@@ -60,8 +60,8 @@
       "pos": "RB",
       "nfl": "GB",
       "age": 25,
-      "injury": "Out",
-      "injury_part": "Coach's Decision",
+      "injury": null,
+      "injury_part": null,
       "depth": 3,
       "proj": null,
       "adds": 0,
@@ -120,7 +120,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 18.09,
-      "adds": 17744,
+      "adds": 19016,
       "value": 103,
       "ecr": 196.7
     },
@@ -161,7 +161,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 12.2,
+      "proj": 12.21,
       "adds": 0,
       "value": 3804,
       "ecr": 43.2
@@ -176,7 +176,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 19.25,
-      "adds": 345424,
+      "adds": 415752,
       "value": 1282,
       "ecr": 89.5
     },
@@ -203,8 +203,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 10.12,
-      "adds": 29304,
+      "proj": 10.11,
+      "adds": 39360,
       "value": 743,
       "ecr": 112.7
     },
@@ -218,7 +218,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.11,
-      "adds": 31232,
+      "adds": 42704,
       "value": 83,
       "ecr": 206.2
     },
@@ -256,11 +256,11 @@
       "pos": "RB",
       "nfl": "BAL",
       "age": 29,
-      "injury": "Questionable",
-      "injury_part": "Concussion",
+      "injury": null,
+      "injury_part": null,
       "depth": 2,
       "proj": 8.91,
-      "adds": 52560,
+      "adds": 82881,
       "value": 20,
       "ecr": 266
     },
@@ -318,7 +318,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.06,
-      "adds": 67018,
+      "adds": 64554,
       "value": 442,
       "ecr": 134.8
     },
@@ -342,8 +342,8 @@
       "pos": "QB",
       "nfl": "LAR",
       "age": 24,
-      "injury": "Out",
-      "injury_part": "Coach's Decision",
+      "injury": null,
+      "injury_part": null,
       "depth": 3,
       "proj": null,
       "adds": 0,
@@ -373,8 +373,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 16.99,
-      "adds": 17514,
+      "proj": 16.98,
+      "adds": 21343,
       "value": 196,
       "ecr": 169.3
     },
@@ -430,7 +430,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.74,
-      "adds": 59152,
+      "adds": 79656,
       "value": 143,
       "ecr": 182.8
     },
@@ -444,7 +444,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.82,
-      "adds": 316162,
+      "adds": 419384,
       "value": 122,
       "ecr": 189.6
     },
@@ -454,8 +454,8 @@
       "pos": "WR",
       "nfl": "HOU",
       "age": 24,
-      "injury": "Out",
-      "injury_part": "Coach's Decision",
+      "injury": null,
+      "injury_part": null,
       "depth": 5,
       "proj": 2.14,
       "adds": 0,
@@ -472,7 +472,7 @@
       "injury_part": null,
       "depth": null,
       "proj": 11.12,
-      "adds": 22760,
+      "adds": 34770,
       "value": 98,
       "ecr": 198.8
     },
@@ -513,7 +513,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.57,
+      "proj": 3.56,
       "adds": 0,
       "value": 92,
       "ecr": 201.5
@@ -530,7 +530,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 17.8,
-      "adds": 105416,
+      "adds": 129264,
       "value": 4,
       "ecr": 335
     },
@@ -543,8 +543,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 16.99,
-      "adds": 17514,
+      "proj": 16.98,
+      "adds": 21343,
       "value": 196,
       "ecr": 169.3
     },
@@ -558,7 +558,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 15.41,
-      "adds": 10034,
+      "adds": 11847,
       "value": 10,
       "ecr": 294.5
     },
@@ -600,7 +600,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 12.54,
-      "adds": 175540,
+      "adds": 204565,
       "value": 2,
       "ecr": 356
     },
@@ -614,7 +614,7 @@
       "injury_part": null,
       "depth": null,
       "proj": 11.12,
-      "adds": 22760,
+      "adds": 34770,
       "value": 98,
       "ecr": 198.8
     },
@@ -628,7 +628,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 10.63,
-      "adds": 131784,
+      "adds": 173744,
       "value": 3,
       "ecr": 341.5
     },
@@ -656,7 +656,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 7.22,
-      "adds": 220524,
+      "adds": 242520,
       "value": 21,
       "ecr": 265
     },
@@ -670,7 +670,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.14,
-      "adds": 45075,
+      "adds": 58122,
       "value": 7,
       "ecr": 311
     },
@@ -684,7 +684,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 7.02,
-      "adds": 78358,
+      "adds": 106898,
       "value": 3,
       "ecr": 349
     },
@@ -712,7 +712,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.02,
-      "adds": 27033,
+      "adds": 30819,
       "value": 12,
       "ecr": 290
     },
@@ -742,7 +742,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.05,
-      "adds": 514482,
+      "adds": 635592,
       "value": 88,
       "ecr": 203.7
     },
@@ -756,7 +756,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.82,
-      "adds": 316162,
+      "adds": 419384,
       "value": 122,
       "ecr": 189.6
     },
@@ -770,23 +770,9 @@
       "injury_part": null,
       "depth": 1,
       "proj": 7.22,
-      "adds": 220524,
+      "adds": 242520,
       "value": 21,
       "ecr": 265
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "nfl": "PIT",
-      "age": 25,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": 12.54,
-      "adds": 175540,
-      "value": 2,
-      "ecr": 356
     },
     {
       "id": "9225",
@@ -798,9 +784,23 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.62,
-      "adds": 158802,
+      "adds": 234402,
       "value": 81,
       "ecr": 207
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "nfl": "PIT",
+      "age": 25,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": 12.54,
+      "adds": 204565,
+      "value": 2,
+      "ecr": 356
     },
     {
       "id": "9230",
@@ -812,7 +812,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 10.63,
-      "adds": 131784,
+      "adds": 173744,
       "value": 3,
       "ecr": 341.5
     },
@@ -826,7 +826,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 17.8,
-      "adds": 105416,
+      "adds": 129264,
       "value": 4,
       "ecr": 335
     },
@@ -840,23 +840,9 @@
       "injury_part": null,
       "depth": 3,
       "proj": 7.02,
-      "adds": 78358,
+      "adds": 106898,
       "value": 3,
       "ecr": 349
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "nfl": "NE",
-      "age": 22,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 5.06,
-      "adds": 67018,
-      "value": 442,
-      "ecr": 134.8
     },
     {
       "id": "12535",
@@ -868,9 +854,23 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.74,
-      "adds": 59152,
+      "adds": 79656,
       "value": 143,
       "ecr": 182.8
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "nfl": "NE",
+      "age": 22,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 5.06,
+      "adds": 64554,
+      "value": 442,
+      "ecr": 134.8
     },
     {
       "id": "11579",
@@ -882,23 +882,9 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.14,
-      "adds": 45075,
+      "adds": 58122,
       "value": 7,
       "ecr": 311
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "nfl": "ATL",
-      "age": 26,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 6.02,
-      "adds": 27033,
-      "value": 12,
-      "ecr": 290
     },
     {
       "id": "12482",
@@ -910,7 +896,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 4.96,
-      "adds": 26726,
+      "adds": 35847,
       "value": 17,
       "ecr": 273
     },
@@ -924,23 +910,37 @@
       "injury_part": null,
       "depth": null,
       "proj": 11.12,
-      "adds": 22760,
+      "adds": 34770,
       "value": 98,
       "ecr": 198.8
     },
     {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "nfl": "LAR",
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "nfl": "ATL",
+      "age": 26,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 6.02,
+      "adds": 30819,
+      "value": 12,
+      "ecr": 290
+    },
+    {
+      "id": "8161",
+      "name": "Malik Willis",
+      "pos": "QB",
+      "nfl": "MIA",
       "age": 27,
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 4.51,
-      "adds": 21870,
-      "value": 50,
-      "ecr": 227.7
+      "proj": 16.98,
+      "adds": 21343,
+      "value": 196,
+      "ecr": 169.3
     }
   ]
 }
