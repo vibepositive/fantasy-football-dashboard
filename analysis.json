@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:01:33.035Z",
+  "generated_at": "2026-12-23T02:27:06.277Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -84,7 +84,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.6,
-        "adds": 28308,
+        "adds": 34482,
         "value": 354,
         "ecr": 144.2
       },
@@ -168,7 +168,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 18.09,
-        "adds": 14904,
+        "adds": 17744,
         "value": 103,
         "ecr": 196.7
       },
@@ -181,7 +181,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 2,
-        "proj": 7.86,
+        "proj": 6.9,
         "adds": 0,
         "value": 89,
         "ecr": 202.8
@@ -209,7 +209,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 12.19,
+        "proj": 12.2,
         "adds": 0,
         "value": 3804,
         "ecr": 43.2
@@ -224,7 +224,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 19.25,
-        "adds": 273896,
+        "adds": 345424,
         "value": 1282,
         "ecr": 89.5
       },
@@ -252,7 +252,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.12,
-        "adds": 21128,
+        "adds": 29304,
         "value": 743,
         "ecr": 112.7
       },
@@ -266,7 +266,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 6.11,
-        "adds": 23624,
+        "adds": 31232,
         "value": 83,
         "ecr": 206.2
       },
@@ -290,8 +290,8 @@
         "pos": "TE",
         "nfl": "MIN",
         "age": 29,
-        "injury": null,
-        "injury_part": null,
+        "injury": "Questionable",
+        "injury_part": "Chest",
         "depth": 1,
         "proj": 9.51,
         "adds": 0,
@@ -308,7 +308,7 @@
         "injury_part": "Concussion",
         "depth": 2,
         "proj": 8.91,
-        "adds": 35046,
+        "adds": 52560,
         "value": 20,
         "ecr": 266
       },
@@ -349,7 +349,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.92,
+        "proj": 11.91,
         "adds": 0,
         "value": 1565,
         "ecr": 81
@@ -379,7 +379,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 12.19,
+        "proj": 12.2,
         "adds": 0,
         "value": 3804,
         "ecr": 43.2
@@ -393,7 +393,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.92,
+        "proj": 11.91,
         "adds": 0,
         "value": 1565,
         "ecr": 81
@@ -408,7 +408,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.12,
-        "adds": 21128,
+        "adds": 29304,
         "value": 743,
         "ecr": 112.7
       },
@@ -422,7 +422,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.6,
-        "adds": 28308,
+        "adds": 34482,
         "value": 354,
         "ecr": 144.2
       },
@@ -432,8 +432,8 @@
         "pos": "TE",
         "nfl": "MIN",
         "age": 29,
-        "injury": null,
-        "injury_part": null,
+        "injury": "Questionable",
+        "injury_part": "Chest",
         "depth": 1,
         "proj": 9.51,
         "adds": 0,
@@ -540,7 +540,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.06,
-      "adds": 55629,
+      "adds": 67018,
       "value": 442,
       "ecr": 134.8
     },
@@ -596,7 +596,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 16.99,
-      "adds": 14224,
+      "adds": 17514,
       "value": 196,
       "ecr": 169.3
     },
@@ -652,7 +652,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.74,
-      "adds": 44360,
+      "adds": 59152,
       "value": 143,
       "ecr": 182.8
     },
@@ -666,7 +666,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.82,
-      "adds": 239708,
+      "adds": 316162,
       "value": 122,
       "ecr": 189.6
     },
@@ -693,8 +693,8 @@
       "injury": null,
       "injury_part": null,
       "depth": null,
-      "proj": 11.14,
-      "adds": 15465,
+      "proj": 11.12,
+      "adds": 22760,
       "value": 98,
       "ecr": 198.8
     },
@@ -764,7 +764,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.05,
-      "adds": 403140,
+      "adds": 514482,
       "value": 88,
       "ecr": 203.7
     },
@@ -805,8 +805,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 5.61,
-      "adds": 107016,
+      "proj": 5.62,
+      "adds": 158802,
       "value": 81,
       "ecr": 207
     },
@@ -890,7 +890,7 @@
       "injury_part": "Coach's Decision",
       "depth": 4,
       "proj": 0.21,
-      "adds": 6279,
+      "adds": 6146,
       "value": 64,
       "ecr": 217
     },
@@ -960,7 +960,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 4.51,
-      "adds": 19968,
+      "adds": 21870,
       "value": 50,
       "ecr": 227.7
     },
@@ -1029,8 +1029,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 17.73,
-      "adds": 83584,
+      "proj": 17.8,
+      "adds": 105416,
       "value": 4,
       "ecr": 335
     },
@@ -1044,7 +1044,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 15.41,
-      "adds": 7907,
+      "adds": 10034,
       "value": 10,
       "ecr": 294.5
     },
@@ -1071,8 +1071,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 12.53,
-      "adds": 165130,
+      "proj": 12.54,
+      "adds": 175540,
       "value": 2,
       "ecr": 356
     },
@@ -1086,7 +1086,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 10.63,
-      "adds": 101528,
+      "adds": 131784,
       "value": 3,
       "ecr": 341.5
     },
@@ -1113,8 +1113,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 7.21,
-      "adds": 186852,
+      "proj": 7.22,
+      "adds": 220524,
       "value": 21,
       "ecr": 265
     },
@@ -1127,8 +1127,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 7.12,
-      "adds": 34962,
+      "proj": 7.14,
+      "adds": 45075,
       "value": 7,
       "ecr": 311
     },
@@ -1142,7 +1142,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 7.02,
-      "adds": 59996,
+      "adds": 78358,
       "value": 3,
       "ecr": 349
     },
@@ -1170,7 +1170,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.02,
-      "adds": 23193,
+      "adds": 27033,
       "value": 12,
       "ecr": 290
     },
@@ -1198,7 +1198,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.86,
-      "adds": 5341,
+      "adds": 6944,
       "value": 3,
       "ecr": 347
     },
@@ -1212,7 +1212,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.5,
-      "adds": 4606,
+      "adds": 6244,
       "value": 2,
       "ecr": 356.2
     },
@@ -1226,7 +1226,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.47,
-      "adds": 6032,
+      "adds": 7592,
       "value": 27,
       "ecr": 254.2
     },
@@ -1254,7 +1254,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 4.96,
-      "adds": 21042,
+      "adds": 26726,
       "value": 17,
       "ecr": 273
     },
@@ -1267,7 +1267,7 @@
       "injury": "Out",
       "injury_part": "Knee",
       "depth": 2,
-      "proj": 4.83,
+      "proj": 4.84,
       "adds": 0,
       "value": 5,
       "ecr": 325
@@ -1287,20 +1287,6 @@
       "ecr": 308
     },
     {
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "nfl": "ATL",
-      "age": 39,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": null,
-      "adds": 6032,
-      "value": 3,
-      "ecr": 354
-    },
-    {
       "id": "8127",
       "name": "Charlie Kolar",
       "pos": "TE",
@@ -1310,9 +1296,23 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.26,
-      "adds": 4563,
+      "adds": 6246,
       "value": 9,
       "ecr": 301.5
+    },
+    {
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "nfl": "ATL",
+      "age": 39,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": null,
+      "adds": 5156,
+      "value": 3,
+      "ecr": 354
     }
   ],
   "market_date": "2026-12-18"
