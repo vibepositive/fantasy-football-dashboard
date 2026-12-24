@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:20:07.884Z",
+  "generated_at": "2026-12-24T11:33:41.370Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -84,7 +84,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.61,
-        "adds": 43530,
+        "adds": 34944,
         "value": 354,
         "ecr": 144.2
       },
@@ -111,7 +111,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 5.56,
+        "proj": 5.57,
         "adds": 0,
         "value": 184,
         "ecr": 172
@@ -125,7 +125,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 3,
-        "proj": 4.61,
+        "proj": 4.2,
         "adds": 0,
         "value": 448,
         "ecr": 134.2
@@ -154,7 +154,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 18.09,
-        "adds": 27504,
+        "adds": 24680,
         "value": 103,
         "ecr": 196.7
       },
@@ -166,7 +166,7 @@
         "age": 29,
         "injury": null,
         "injury_part": null,
-        "depth": 3,
+        "depth": 2,
         "proj": 6.9,
         "adds": 0,
         "value": 89,
@@ -195,7 +195,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 12.26,
+        "proj": 12.25,
         "adds": 0,
         "value": 3804,
         "ecr": 43.2
@@ -210,7 +210,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 7,
-        "adds": 95678,
+        "adds": 61868,
         "value": 3,
         "ecr": 349
       },
@@ -224,7 +224,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 19.32,
-        "adds": 431472,
+        "adds": 325936,
         "value": 1282,
         "ecr": 89.5
       },
@@ -251,8 +251,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 10.04,
-        "adds": 74680,
+        "proj": 10.06,
+        "adds": 68768,
         "value": 743,
         "ecr": 112.7
       },
@@ -266,7 +266,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 6.08,
-        "adds": 44968,
+        "adds": 31584,
         "value": 83,
         "ecr": 206.2
       },
@@ -308,7 +308,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 8.95,
-        "adds": 171810,
+        "adds": 150804,
         "value": 20,
         "ecr": 266
       },
@@ -349,7 +349,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.9,
+        "proj": 11.83,
         "adds": 0,
         "value": 1565,
         "ecr": 81
@@ -379,7 +379,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 12.26,
+        "proj": 12.25,
         "adds": 0,
         "value": 3804,
         "ecr": 43.2
@@ -393,7 +393,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.9,
+        "proj": 11.83,
         "adds": 0,
         "value": 1565,
         "ecr": 81
@@ -407,8 +407,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 10.04,
-        "adds": 74680,
+        "proj": 10.06,
+        "adds": 68768,
         "value": 743,
         "ecr": 112.7
       },
@@ -422,7 +422,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.61,
-        "adds": 43530,
+        "adds": 34944,
         "value": 354,
         "ecr": 144.2
       },
@@ -450,7 +450,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 7,
-        "adds": 95678,
+        "adds": 61868,
         "value": 3,
         "ecr": 349
       },
@@ -478,7 +478,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 8.95,
-        "adds": 171810,
+        "adds": 150804,
         "value": 20,
         "ecr": 266
       }
@@ -540,7 +540,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.05,
-      "adds": 51471,
+      "adds": 34965,
       "value": 442,
       "ecr": 134.8
     },
@@ -582,7 +582,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.68,
-      "adds": 55470,
+      "adds": 39190,
       "value": 202,
       "ecr": 168.2
     },
@@ -595,7 +595,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.18,
+      "proj": 4.19,
       "adds": 0,
       "value": 202,
       "ecr": 168.2
@@ -609,8 +609,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 16.94,
-      "adds": 27895,
+      "proj": 16.95,
+      "adds": 23898,
       "value": 196,
       "ecr": 169.3
     },
@@ -623,7 +623,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 5.26,
+      "proj": 4.7,
       "adds": 0,
       "value": 196,
       "ecr": 169.5
@@ -666,7 +666,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.74,
-      "adds": 81640,
+      "adds": 63936,
       "value": 143,
       "ecr": 182.8
     },
@@ -680,7 +680,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.81,
-      "adds": 414533,
+      "adds": 290003,
       "value": 122,
       "ecr": 189.6
     },
@@ -693,7 +693,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 5,
-      "proj": 2.12,
+      "proj": 1.94,
       "adds": 0,
       "value": 99,
       "ecr": 198.6
@@ -707,8 +707,8 @@
       "injury": null,
       "injury_part": null,
       "depth": null,
-      "proj": 11.14,
-      "adds": 32675,
+      "proj": 11.21,
+      "adds": 22360,
       "value": 98,
       "ecr": 198.8
     },
@@ -762,7 +762,7 @@
       "age": 25,
       "injury": "Questionable",
       "injury_part": "Knee - MCL",
-      "depth": 3,
+      "depth": 2,
       "proj": 3.12,
       "adds": 0,
       "value": 91,
@@ -777,7 +777,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 2.89,
+      "proj": 2.88,
       "adds": 0,
       "value": 87,
       "ecr": 203.8
@@ -805,7 +805,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 4,
-      "proj": 1.01,
+      "proj": 0.9,
       "adds": 0,
       "value": 81,
       "ecr": 207
@@ -876,7 +876,7 @@
       "injury_part": null,
       "depth": 4,
       "proj": 0.22,
-      "adds": 11088,
+      "adds": 6769,
       "value": 64,
       "ecr": 217
     },
@@ -889,7 +889,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.73,
+      "proj": 4.33,
       "adds": 0,
       "value": 61,
       "ecr": 219
@@ -917,7 +917,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.77,
+      "proj": 5.78,
       "adds": 0,
       "value": 57,
       "ecr": 221.7
@@ -930,7 +930,7 @@
       "age": 24,
       "injury": null,
       "injury_part": null,
-      "depth": 2,
+      "depth": 3,
       "proj": 2.94,
       "adds": 0,
       "value": 51,
@@ -945,8 +945,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 4.57,
-      "adds": 14262,
+      "proj": 4.92,
+      "adds": 10410,
       "value": 50,
       "ecr": 227.7
     },
@@ -959,7 +959,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 13.36,
+      "proj": 13.35,
       "adds": 0,
       "value": 46,
       "ecr": 231.2
@@ -1000,8 +1000,8 @@
       "age": 24,
       "injury": null,
       "injury_part": null,
-      "depth": 5,
-      "proj": 2.77,
+      "depth": 3,
+      "proj": 3.22,
       "adds": 0,
       "value": 40,
       "ecr": 236.7
@@ -1030,7 +1030,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 17.8,
-      "adds": 173144,
+      "adds": 147408,
       "value": 4,
       "ecr": 335
     },
@@ -1044,7 +1044,7 @@
       "injury_part": "Chest",
       "depth": 1,
       "proj": 15.32,
-      "adds": 10963,
+      "adds": 8071,
       "value": 10,
       "ecr": 294.5
     },
@@ -1071,8 +1071,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 12.55,
-      "adds": 135910,
+      "proj": 12.64,
+      "adds": 80815,
       "value": 2,
       "ecr": 356
     },
@@ -1085,8 +1085,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 11.13,
-      "adds": 136808,
+      "proj": 10.41,
+      "adds": 87864,
       "value": 3,
       "ecr": 341.5
     },
@@ -1099,7 +1099,7 @@
       "injury": null,
       "injury_part": null,
       "depth": null,
-      "proj": 9.02,
+      "proj": 9.21,
       "adds": 0,
       "value": 2,
       "ecr": 370.2
@@ -1113,8 +1113,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 7.21,
-      "adds": 205372,
+      "proj": 7.28,
+      "adds": 142136,
       "value": 21,
       "ecr": 265
     },
@@ -1133,20 +1133,6 @@
       "ecr": 275.2
     },
     {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "nfl": "ATL",
-      "age": 26,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 6.02,
-      "adds": 20097,
-      "value": 12,
-      "ecr": 290
-    },
-    {
       "id": "3155",
       "name": "Laquon Treadwell",
       "pos": "WR",
@@ -1159,6 +1145,20 @@
       "adds": 0,
       "value": 1,
       "ecr": 381
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "nfl": "ATL",
+      "age": 26,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 5.87,
+      "adds": 10491,
+      "value": 12,
+      "ecr": 290
     },
     {
       "id": "11762",
@@ -1175,6 +1175,20 @@
       "ecr": 347
     },
     {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "nfl": "GB",
+      "age": 31,
+      "injury": null,
+      "injury_part": null,
+      "depth": 1,
+      "proj": 5.47,
+      "adds": 0,
+      "value": 2,
+      "ecr": 356.2
+    },
+    {
       "id": "4033",
       "name": "David Njoku",
       "pos": "TE",
@@ -1183,8 +1197,8 @@
       "injury": "Questionable",
       "injury_part": "Foot",
       "depth": 1,
-      "proj": 5.43,
-      "adds": 8692,
+      "proj": 5.44,
+      "adds": 0,
       "value": 27,
       "ecr": 254.2
     },
@@ -1197,8 +1211,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 5.19,
-      "adds": 10424,
+      "proj": 5.39,
+      "adds": 16200,
       "value": 2,
       "ecr": 371.2
     },
@@ -1217,18 +1231,18 @@
       "ecr": 342.7
     },
     {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
       "nfl": "GB",
-      "age": 31,
+      "age": 25,
       "injury": null,
       "injury_part": null,
-      "depth": 1,
-      "proj": 4.94,
-      "adds": 8750,
-      "value": 2,
-      "ecr": 356.2
+      "depth": 3,
+      "proj": 4.93,
+      "adds": 21973,
+      "value": 17,
+      "ecr": 273
     },
     {
       "id": "2505",
@@ -1239,24 +1253,24 @@
       "injury": "Questionable",
       "injury_part": "Knee",
       "depth": 2,
-      "proj": 4.84,
+      "proj": 4.88,
       "adds": 0,
       "value": 5,
       "ecr": 325
     },
     {
-      "id": "12482",
-      "name": "Savion Williams",
+      "id": "3634",
+      "name": "Kalif Raymond",
       "pos": "WR",
-      "nfl": "GB",
-      "age": 25,
+      "nfl": "CHI",
+      "age": 32,
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.56,
-      "adds": 34020,
-      "value": 17,
-      "ecr": 273
+      "proj": 4.47,
+      "adds": 0,
+      "value": 8,
+      "ecr": 308
     },
     {
       "id": "10226",
@@ -1282,7 +1296,7 @@
       "injury_part": "Oblique",
       "depth": 5,
       "proj": null,
-      "adds": 9134,
+      "adds": 8738,
       "value": 25,
       "ecr": 256.3
     }
