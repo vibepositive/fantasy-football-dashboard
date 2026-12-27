@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:55:24.915Z",
+  "generated_at": "2026-12-27T01:34:28.684Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -84,7 +84,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.57,
-        "adds": 17058,
+        "adds": 13710,
         "value": 486,
         "ecr": 130.8
       },
@@ -153,8 +153,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 17.96,
-        "adds": 5936,
+        "proj": 17.89,
+        "adds": 6256,
         "value": 115,
         "ecr": 192.2
       },
@@ -210,7 +210,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 8.4,
-        "adds": 58024,
+        "adds": 47204,
         "value": 5,
         "ecr": 329.5
       },
@@ -224,7 +224,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 19.17,
-        "adds": 49752,
+        "adds": 47296,
         "value": 1080,
         "ecr": 96.8
       },
@@ -238,7 +238,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 6.81,
-        "adds": 7535,
+        "adds": 6625,
         "value": 5932,
         "ecr": 24.3
       },
@@ -251,8 +251,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 10.25,
-        "adds": 45184,
+        "proj": 10.24,
+        "adds": 37504,
         "value": 918,
         "ecr": 103.7
       },
@@ -266,7 +266,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 5.94,
-        "adds": 18568,
+        "adds": 16432,
         "value": 66,
         "ecr": 215.8
       },
@@ -293,7 +293,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 9.47,
+        "proj": 9.43,
         "adds": 0,
         "value": 792,
         "ecr": 110
@@ -307,8 +307,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 2,
-        "proj": 8.95,
-        "adds": 61398,
+        "proj": 8.96,
+        "adds": 58392,
         "value": 20,
         "ecr": 266
       },
@@ -331,7 +331,7 @@
         "name": "Brock Purdy",
         "pos": "QB",
         "nfl": "SF",
-        "age": 26,
+        "age": 27,
         "injury": null,
         "injury_part": null,
         "depth": 1,
@@ -361,7 +361,7 @@
         "name": "Brock Purdy",
         "pos": "QB",
         "nfl": "SF",
-        "age": 26,
+        "age": 27,
         "injury": null,
         "injury_part": null,
         "depth": 1,
@@ -407,8 +407,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 10.25,
-        "adds": 45184,
+        "proj": 10.24,
+        "adds": 37504,
         "value": 918,
         "ecr": 103.7
       },
@@ -422,7 +422,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.57,
-        "adds": 17058,
+        "adds": 13710,
         "value": 486,
         "ecr": 130.8
       },
@@ -435,7 +435,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 9.47,
+        "proj": 9.43,
         "adds": 0,
         "value": 792,
         "ecr": 110
@@ -450,7 +450,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 8.4,
-        "adds": 58024,
+        "adds": 47204,
         "value": 5,
         "ecr": 329.5
       },
@@ -477,27 +477,13 @@
         "injury": null,
         "injury_part": null,
         "depth": 2,
-        "proj": 8.95,
-        "adds": 61398,
+        "proj": 8.96,
+        "adds": 58392,
         "value": 20,
         "ecr": 266
       }
     ],
     "reserve": [
-      {
-        "id": "13287",
-        "name": "Jeremiyah Love",
-        "pos": "RB",
-        "nfl": "ARI",
-        "age": 21,
-        "injury": null,
-        "injury_part": null,
-        "depth": 2,
-        "proj": 6.81,
-        "adds": 7535,
-        "value": 5932,
-        "ecr": 24.3
-      },
       {
         "id": "4950",
         "name": "Christian Kirk",
@@ -540,7 +526,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.05,
-      "adds": 8848,
+      "adds": 8960,
       "value": 567,
       "ecr": 124.2
     },
@@ -582,7 +568,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 17.08,
-      "adds": 5754,
+      "adds": 5803,
       "value": 230,
       "ecr": 162.6
     },
@@ -596,7 +582,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.68,
-      "adds": 9666,
+      "adds": 9736,
       "value": 202,
       "ecr": 168.2
     },
@@ -623,7 +609,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.7,
+      "proj": 4.69,
       "adds": 0,
       "value": 198,
       "ecr": 169
@@ -680,7 +666,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 3.74,
-      "adds": 126456,
+      "adds": 132840,
       "value": 143,
       "ecr": 182.8
     },
@@ -693,8 +679,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.56,
-      "adds": 5190,
+      "proj": 5.57,
+      "adds": 5660,
       "value": 138,
       "ecr": 184.4
     },
@@ -708,7 +694,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.44,
-      "adds": 122710,
+      "adds": 129535,
       "value": 131,
       "ecr": 186.7
     },
@@ -722,7 +708,7 @@
       "injury_part": null,
       "depth": null,
       "proj": 10.48,
-      "adds": 3165,
+      "adds": 3095,
       "value": 106,
       "ecr": 195.5
     },
@@ -960,7 +946,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 7.23,
-      "adds": 36036,
+      "adds": 35604,
       "value": 56,
       "ecr": 222.7
     },
@@ -1016,7 +1002,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.21,
-      "adds": 3438,
+      "adds": 3588,
       "value": 46,
       "ecr": 231.4
     },
@@ -1058,7 +1044,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 12.76,
-      "adds": 11790,
+      "adds": 11320,
       "value": 3,
       "ecr": 349.5
     },
@@ -1086,7 +1072,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.14,
-      "adds": 20547,
+      "adds": 18882,
       "value": 19,
       "ecr": 268.7
     },
@@ -1114,7 +1100,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 6.51,
-      "adds": 14484,
+      "adds": 16116,
       "value": 2,
       "ecr": 363
     },
@@ -1128,7 +1114,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.44,
-      "adds": 9796,
+      "adds": 9956,
       "value": 7,
       "ecr": 310.7
     },
@@ -1142,7 +1128,7 @@
       "injury_part": null,
       "depth": null,
       "proj": 6.11,
-      "adds": 16098,
+      "adds": 5937,
       "value": 2,
       "ecr": 373
     },
@@ -1184,7 +1170,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.75,
-      "adds": 3619,
+      "adds": 4564,
       "value": 5,
       "ecr": 321.5
     },
@@ -1198,7 +1184,7 @@
       "injury_part": "Foot",
       "depth": 1,
       "proj": 5.49,
-      "adds": 3848,
+      "adds": 3916,
       "value": 27,
       "ecr": 254.4
     },
@@ -1249,11 +1235,11 @@
       "name": "Brevyn Spann-Ford",
       "pos": "TE",
       "nfl": "DAL",
-      "age": 26,
+      "age": 27,
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.11,
+      "proj": 5.13,
       "adds": 0,
       "value": 3,
       "ecr": 348.5
@@ -1268,7 +1254,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 4.92,
-      "adds": 33523,
+      "adds": 29897,
       "value": 17,
       "ecr": 273
     },
@@ -1310,7 +1296,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 4.48,
-      "adds": 29043,
+      "adds": 27270,
       "value": 2,
       "ecr": 366
     },
@@ -1324,9 +1310,37 @@
       "injury_part": null,
       "depth": 2,
       "proj": 1.86,
-      "adds": 11772,
+      "adds": 11376,
       "value": 6,
       "ecr": 315.3
+    },
+    {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "nfl": "DET",
+      "age": 25,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 1.95,
+      "adds": 3199,
+      "value": 23,
+      "ecr": 261
+    },
+    {
+      "id": "8250",
+      "name": "Tay Martin",
+      "pos": "WR",
+      "nfl": "DET",
+      "age": 29,
+      "injury": null,
+      "injury_part": null,
+      "depth": 4,
+      "proj": 0.24,
+      "adds": 3072,
+      "value": null,
+      "ecr": null
     }
   ],
   "market_date": "2026-12-25"
