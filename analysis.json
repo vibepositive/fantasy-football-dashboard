@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:16:03.748Z",
+  "generated_at": "2026-12-28T19:13:51.767Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -84,7 +84,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.62,
-        "adds": 9072,
+        "adds": 4356,
         "value": 486,
         "ecr": 130.8
       },
@@ -112,7 +112,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 5.48,
-        "adds": 3534,
+        "adds": 4284,
         "value": 212,
         "ecr": 166
       },
@@ -210,7 +210,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 8.5,
-        "adds": 26528,
+        "adds": 9736,
         "value": 5,
         "ecr": 329.5
       },
@@ -224,7 +224,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 19.25,
-        "adds": 33152,
+        "adds": 20848,
         "value": 1080,
         "ecr": 96.8
       },
@@ -238,7 +238,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 6.7,
-        "adds": 15630,
+        "adds": 15435,
         "value": 5932,
         "ecr": 24.3
       },
@@ -252,7 +252,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.36,
-        "adds": 32312,
+        "adds": 28944,
         "value": 918,
         "ecr": 103.7
       },
@@ -308,7 +308,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 9.19,
-        "adds": 64710,
+        "adds": 63054,
         "value": 20,
         "ecr": 266
       },
@@ -408,7 +408,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.36,
-        "adds": 32312,
+        "adds": 28944,
         "value": 918,
         "ecr": 103.7
       },
@@ -422,7 +422,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.62,
-        "adds": 9072,
+        "adds": 4356,
         "value": 486,
         "ecr": 130.8
       },
@@ -450,7 +450,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 8.5,
-        "adds": 26528,
+        "adds": 9736,
         "value": 5,
         "ecr": 329.5
       },
@@ -478,7 +478,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 9.19,
-        "adds": 64710,
+        "adds": 63054,
         "value": 20,
         "ecr": 266
       }
@@ -526,7 +526,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.05,
-      "adds": 3423,
+      "adds": 0,
       "value": 567,
       "ecr": 124.2
     },
@@ -564,11 +564,11 @@
       "pos": "QB",
       "nfl": "MIA",
       "age": 27,
-      "injury": null,
-      "injury_part": null,
+      "injury": "Questionable",
+      "injury_part": "Groin",
       "depth": 1,
       "proj": 17.3,
-      "adds": 3150,
+      "adds": 0,
       "value": 230,
       "ecr": 162.6
     },
@@ -582,7 +582,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.74,
-      "adds": 8248,
+      "adds": 5744,
       "value": 202,
       "ecr": 168.2
     },
@@ -665,8 +665,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.75,
-      "adds": 334376,
+      "proj": 3.76,
+      "adds": 235328,
       "value": 143,
       "ecr": 182.8
     },
@@ -694,7 +694,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.5,
-      "adds": 66444,
+      "adds": 17815,
       "value": 131,
       "ecr": 186.7
     },
@@ -946,7 +946,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 8.16,
-      "adds": 13492,
+      "adds": 0,
       "value": 56,
       "ecr": 222.7
     },
@@ -1044,7 +1044,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 12.81,
-      "adds": 7355,
+      "adds": 0,
       "value": 3,
       "ecr": 349.5
     },
@@ -1058,7 +1058,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 10.42,
-      "adds": 3232,
+      "adds": 3648,
       "value": 3,
       "ecr": 341.5
     },
@@ -1072,7 +1072,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.13,
-      "adds": 48375,
+      "adds": 61725,
       "value": 19,
       "ecr": 268.7
     },
@@ -1100,7 +1100,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 6.5,
-      "adds": 14718,
+      "adds": 10656,
       "value": 2,
       "ecr": 363
     },
@@ -1114,7 +1114,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.44,
-      "adds": 8220,
+      "adds": 3056,
       "value": 7,
       "ecr": 310.7
     },
@@ -1170,7 +1170,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.75,
-      "adds": 3171,
+      "adds": 3325,
       "value": 5,
       "ecr": 321.5
     },
@@ -1198,7 +1198,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.46,
-      "adds": 0,
+      "adds": 2751,
       "value": 2,
       "ecr": 362.5
     },
@@ -1254,7 +1254,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 4.92,
-      "adds": 35980,
+      "adds": 46606,
       "value": 17,
       "ecr": 273
     },
@@ -1310,7 +1310,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": null,
-      "adds": 108414,
+      "adds": 159111,
       "value": 15,
       "ecr": 279
     },
@@ -1324,7 +1324,7 @@
       "injury_part": null,
       "depth": 4,
       "proj": null,
-      "adds": 61074,
+      "adds": 79812,
       "value": 15,
       "ecr": 278.3
     },
@@ -1338,7 +1338,7 @@
       "injury_part": null,
       "depth": 4,
       "proj": 0.24,
-      "adds": 18824,
+      "adds": 15880,
       "value": null,
       "ecr": null
     },
@@ -1351,8 +1351,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 2.04,
-      "adds": 13552,
+      "proj": 2.05,
+      "adds": 14224,
       "value": 23,
       "ecr": 261
     },
@@ -1366,49 +1366,7 @@
       "injury_part": null,
       "depth": 4,
       "proj": 0.98,
-      "adds": 11025,
-      "value": null,
-      "ecr": null
-    },
-    {
-      "id": "7608",
-      "name": "Khalil Herbert",
-      "pos": "RB",
-      "nfl": "ATL",
-      "age": 28,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 4.41,
-      "adds": 8379,
-      "value": 2,
-      "ecr": 366
-    },
-    {
-      "id": "7891",
-      "name": "Brock Wright",
-      "pos": "TE",
-      "nfl": "DET",
-      "age": 28,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 1.32,
-      "adds": 6104,
-      "value": 2,
-      "ecr": 362
-    },
-    {
-      "id": "11306",
-      "name": "Xavier Gipson",
-      "pos": "WR",
-      "nfl": "NYG",
-      "age": 25,
-      "injury": null,
-      "injury_part": null,
-      "depth": 3,
-      "proj": 0.66,
-      "adds": 4413,
+      "adds": 12294,
       "value": null,
       "ecr": null
     },
@@ -1422,23 +1380,65 @@
       "injury_part": "Ankle",
       "depth": 3,
       "proj": 1.49,
-      "adds": 4272,
+      "adds": 4536,
       "value": 11,
       "ecr": 292.8
     },
     {
-      "id": "12491",
-      "name": "Corey Kiner",
+      "id": "7891",
+      "name": "Brock Wright",
+      "pos": "TE",
+      "nfl": "DET",
+      "age": 28,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 1.32,
+      "adds": 4264,
+      "value": 2,
+      "ecr": 362
+    },
+    {
+      "id": "11306",
+      "name": "Xavier Gipson",
+      "pos": "WR",
+      "nfl": "NYG",
+      "age": 25,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": 0.66,
+      "adds": 3603,
+      "value": null,
+      "ecr": null
+    },
+    {
+      "id": "8207",
+      "name": "Tyler Goodson",
       "pos": "RB",
-      "nfl": "NE",
-      "age": 24,
+      "nfl": "DAL",
+      "age": 26,
       "injury": null,
       "injury_part": null,
       "depth": 2,
       "proj": 1.86,
-      "adds": 3858,
-      "value": 6,
-      "ecr": 315.3
+      "adds": 2268,
+      "value": 2,
+      "ecr": 361
+    },
+    {
+      "id": "6130",
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "nfl": "NYG",
+      "age": 29,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": 1.13,
+      "adds": 2142,
+      "value": 7,
+      "ecr": 312.5
     }
   ],
   "market_date": "2026-12-25"
