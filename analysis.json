@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:13:51.767Z",
+  "generated_at": "2026-12-29T02:29:47.576Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -84,7 +84,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.62,
-        "adds": 4356,
+        "adds": 0,
         "value": 486,
         "ecr": 130.8
       },
@@ -112,7 +112,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 5.48,
-        "adds": 4284,
+        "adds": 3426,
         "value": 212,
         "ecr": 166
       },
@@ -210,7 +210,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 8.5,
-        "adds": 9736,
+        "adds": 0,
         "value": 5,
         "ecr": 329.5
       },
@@ -224,7 +224,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 19.25,
-        "adds": 20848,
+        "adds": 14896,
         "value": 1080,
         "ecr": 96.8
       },
@@ -238,7 +238,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 6.7,
-        "adds": 15435,
+        "adds": 9970,
         "value": 5932,
         "ecr": 24.3
       },
@@ -252,7 +252,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.36,
-        "adds": 28944,
+        "adds": 27008,
         "value": 918,
         "ecr": 103.7
       },
@@ -266,7 +266,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 5.94,
-        "adds": 0,
+        "adds": 1944,
         "value": 66,
         "ecr": 215.8
       },
@@ -308,7 +308,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 9.19,
-        "adds": 63054,
+        "adds": 52155,
         "value": 20,
         "ecr": 266
       },
@@ -408,7 +408,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 10.36,
-        "adds": 28944,
+        "adds": 27008,
         "value": 918,
         "ecr": 103.7
       },
@@ -422,7 +422,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 8.62,
-        "adds": 4356,
+        "adds": 0,
         "value": 486,
         "ecr": 130.8
       },
@@ -450,7 +450,7 @@
         "injury_part": null,
         "depth": 3,
         "proj": 8.5,
-        "adds": 9736,
+        "adds": 0,
         "value": 5,
         "ecr": 329.5
       },
@@ -478,7 +478,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 9.19,
-        "adds": 63054,
+        "adds": 52155,
         "value": 20,
         "ecr": 266
       }
@@ -559,20 +559,6 @@
       "ecr": 153.4
     },
     {
-      "id": "8161",
-      "name": "Malik Willis",
-      "pos": "QB",
-      "nfl": "MIA",
-      "age": 27,
-      "injury": "Questionable",
-      "injury_part": "Groin",
-      "depth": 1,
-      "proj": 17.3,
-      "adds": 0,
-      "value": 230,
-      "ecr": 162.6
-    },
-    {
       "id": "7002",
       "name": "Juwan Johnson",
       "pos": "TE",
@@ -582,7 +568,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.74,
-      "adds": 5744,
+      "adds": 4696,
       "value": 202,
       "ecr": 168.2
     },
@@ -662,11 +648,11 @@
       "pos": "WR",
       "nfl": "DET",
       "age": 24,
-      "injury": null,
-      "injury_part": null,
-      "depth": 3,
-      "proj": 3.76,
-      "adds": 235328,
+      "injury": "Out",
+      "injury_part": "Coach's Decision",
+      "depth": 8,
+      "proj": null,
+      "adds": 122648,
       "value": 143,
       "ecr": 182.8
     },
@@ -694,7 +680,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.5,
-      "adds": 17815,
+      "adds": 2366,
       "value": 131,
       "ecr": 186.7
     },
@@ -706,7 +692,7 @@
       "age": 29,
       "injury": null,
       "injury_part": null,
-      "depth": 1,
+      "depth": null,
       "proj": 10.45,
       "adds": 0,
       "value": 106,
@@ -970,11 +956,11 @@
       "pos": "TE",
       "nfl": "LAR",
       "age": 27,
-      "injury": null,
-      "injury_part": null,
+      "injury": "Questionable",
+      "injury_part": "Hip",
       "depth": 1,
       "proj": 4.77,
-      "adds": 0,
+      "adds": 1866,
       "value": 50,
       "ecr": 227.7
     },
@@ -1005,6 +991,20 @@
       "adds": 0,
       "value": 46,
       "ecr": 231.4
+    },
+    {
+      "id": "12547",
+      "name": "Kyle Williams",
+      "pos": "WR",
+      "nfl": "NE",
+      "age": 24,
+      "injury": null,
+      "injury_part": null,
+      "depth": 4,
+      "proj": 2.72,
+      "adds": 0,
+      "value": 46,
+      "ecr": 230.8
     },
     {
       "id": "11292",
@@ -1058,7 +1058,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 10.42,
-      "adds": 3648,
+      "adds": 3632,
       "value": 3,
       "ecr": 341.5
     },
@@ -1072,7 +1072,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 7.13,
-      "adds": 61725,
+      "adds": 61647,
       "value": 19,
       "ecr": 268.7
     },
@@ -1100,7 +1100,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 6.5,
-      "adds": 10656,
+      "adds": 6396,
       "value": 2,
       "ecr": 363
     },
@@ -1114,7 +1114,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 6.44,
-      "adds": 3056,
+      "adds": 0,
       "value": 7,
       "ecr": 310.7
     },
@@ -1170,7 +1170,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.75,
-      "adds": 3325,
+      "adds": 3157,
       "value": 5,
       "ecr": 321.5
     },
@@ -1198,7 +1198,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 5.46,
-      "adds": 2751,
+      "adds": 2660,
       "value": 2,
       "ecr": 362.5
     },
@@ -1212,7 +1212,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 5.4,
-      "adds": 0,
+      "adds": 1992,
       "value": 2,
       "ecr": 368
     },
@@ -1254,7 +1254,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": 4.92,
-      "adds": 46606,
+      "adds": 51205,
       "value": 17,
       "ecr": 273
     },
@@ -1310,7 +1310,7 @@
       "injury_part": null,
       "depth": 3,
       "proj": null,
-      "adds": 159111,
+      "adds": 136053,
       "value": 15,
       "ecr": 279
     },
@@ -1324,23 +1324,9 @@
       "injury_part": null,
       "depth": 4,
       "proj": null,
-      "adds": 79812,
+      "adds": 53748,
       "value": 15,
       "ecr": 278.3
-    },
-    {
-      "id": "8250",
-      "name": "Tay Martin",
-      "pos": "WR",
-      "nfl": "DET",
-      "age": 29,
-      "injury": null,
-      "injury_part": null,
-      "depth": 4,
-      "proj": 0.24,
-      "adds": 15880,
-      "value": null,
-      "ecr": null
     },
     {
       "id": "11729",
@@ -1351,10 +1337,24 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 2.05,
-      "adds": 14224,
+      "proj": 2.76,
+      "adds": 21231,
       "value": 23,
       "ecr": 261
+    },
+    {
+      "id": "8250",
+      "name": "Tay Martin",
+      "pos": "WR",
+      "nfl": "DET",
+      "age": 29,
+      "injury": null,
+      "injury_part": null,
+      "depth": 4,
+      "proj": 1.42,
+      "adds": 18208,
+      "value": null,
+      "ecr": null
     },
     {
       "id": "9497",
@@ -1366,7 +1366,21 @@
       "injury_part": null,
       "depth": 4,
       "proj": 0.98,
-      "adds": 12294,
+      "adds": 12744,
+      "value": null,
+      "ecr": null
+    },
+    {
+      "id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "pos": "WR",
+      "nfl": "DET",
+      "age": 31,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": 2.39,
+      "adds": 8088,
       "value": null,
       "ecr": null
     },
@@ -1376,11 +1390,11 @@
       "pos": "RB",
       "nfl": "DET",
       "age": 27,
-      "injury": "Questionable",
+      "injury": "Out",
       "injury_part": "Ankle",
-      "depth": 3,
-      "proj": 1.49,
-      "adds": 4536,
+      "depth": 4,
+      "proj": null,
+      "adds": 4336,
       "value": 11,
       "ecr": 292.8
     },
@@ -1394,7 +1408,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 1.32,
-      "adds": 4264,
+      "adds": 3408,
       "value": 2,
       "ecr": 362
     },
@@ -1408,23 +1422,9 @@
       "injury_part": null,
       "depth": 3,
       "proj": 0.66,
-      "adds": 3603,
+      "adds": 3123,
       "value": null,
       "ecr": null
-    },
-    {
-      "id": "8207",
-      "name": "Tyler Goodson",
-      "pos": "RB",
-      "nfl": "DAL",
-      "age": 26,
-      "injury": null,
-      "injury_part": null,
-      "depth": 2,
-      "proj": 1.86,
-      "adds": 2268,
-      "value": 2,
-      "ecr": 361
     },
     {
       "id": "6130",
@@ -1436,9 +1436,23 @@
       "injury_part": null,
       "depth": 3,
       "proj": 1.13,
-      "adds": 2142,
+      "adds": 2673,
       "value": 7,
       "ecr": 312.5
+    },
+    {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "nfl": "MIA",
+      "age": 24,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": null,
+      "adds": 1476,
+      "value": 6,
+      "ecr": 318.5
     }
   ],
   "market_date": "2026-12-25"
