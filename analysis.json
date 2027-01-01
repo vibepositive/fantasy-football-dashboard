@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:49:52.223Z",
+  "generated_at": "2027-01-01T00:43:10.894Z",
   "league": {
     "id": "1312504205092610048",
     "name": "Mettlers ",
@@ -83,7 +83,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.09,
+        "proj": 8.05,
         "adds": 0,
         "value": 486,
         "ecr": 130.8
@@ -112,7 +112,7 @@
         "injury_part": null,
         "depth": 1,
         "proj": 6.33,
-        "adds": 24516,
+        "adds": 22734,
         "value": 212,
         "ecr": 166
       },
@@ -122,10 +122,10 @@
         "pos": "WR",
         "nfl": "KC",
         "age": 23,
-        "injury": "Questionable",
+        "injury": "Out",
         "injury_part": "Shoulder",
         "depth": 3,
-        "proj": 5.16,
+        "proj": null,
         "adds": 0,
         "value": 570,
         "ecr": 124
@@ -139,7 +139,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 3,
-        "proj": 6.3,
+        "proj": 6.35,
         "adds": 0,
         "value": 762,
         "ecr": 111.6
@@ -153,7 +153,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 16.68,
+        "proj": 16.59,
         "adds": 0,
         "value": 115,
         "ecr": 192.2
@@ -182,7 +182,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 8.12,
-        "adds": 7375,
+        "adds": 9220,
         "value": 219,
         "ecr": 164.7
       },
@@ -201,20 +201,6 @@
         "ecr": 48.3
       },
       {
-        "id": "12520",
-        "name": "Xavier Restrepo",
-        "pos": "WR",
-        "nfl": "TEN",
-        "age": 24,
-        "injury": null,
-        "injury_part": null,
-        "depth": 3,
-        "proj": 4.85,
-        "adds": 0,
-        "value": 5,
-        "ecr": 329.5
-      },
-      {
         "id": "13269",
         "name": "Fernando Mendoza",
         "pos": "QB",
@@ -223,8 +209,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 20.91,
-        "adds": 81896,
+        "proj": 20.72,
+        "adds": 68256,
         "value": 1080,
         "ecr": 96.8
       },
@@ -237,8 +223,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 10.2,
-        "adds": 31500,
+        "proj": 10.31,
+        "adds": 32320,
         "value": 5932,
         "ecr": 24.3
       },
@@ -251,8 +237,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.55,
-        "adds": 23280,
+        "proj": 8.69,
+        "adds": 19896,
         "value": 918,
         "ecr": 103.7
       },
@@ -266,7 +252,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 5.17,
-        "adds": 7816,
+        "adds": 7920,
         "value": 66,
         "ecr": 215.8
       },
@@ -293,7 +279,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.85,
+        "proj": 8.83,
         "adds": 0,
         "value": 792,
         "ecr": 110
@@ -308,7 +294,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 10.39,
-        "adds": 161721,
+        "adds": 160389,
         "value": 20,
         "ecr": 266
       },
@@ -335,7 +321,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 20.86,
+        "proj": 20.33,
         "adds": 0,
         "value": 3521,
         "ecr": 46.5
@@ -349,7 +335,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.39,
+        "proj": 11.4,
         "adds": 0,
         "value": 1458,
         "ecr": 84
@@ -365,7 +351,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 20.86,
+        "proj": 20.33,
         "adds": 0,
         "value": 3521,
         "ecr": 46.5
@@ -393,7 +379,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 11.39,
+        "proj": 11.4,
         "adds": 0,
         "value": 1458,
         "ecr": 84
@@ -407,8 +393,8 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.55,
-        "adds": 23280,
+        "proj": 8.69,
+        "adds": 19896,
         "value": 918,
         "ecr": 103.7
       },
@@ -421,7 +407,7 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.09,
+        "proj": 8.05,
         "adds": 0,
         "value": 486,
         "ecr": 130.8
@@ -435,38 +421,38 @@
         "injury": null,
         "injury_part": null,
         "depth": 1,
-        "proj": 8.85,
+        "proj": 8.83,
         "adds": 0,
         "value": 792,
         "ecr": 110
       },
       {
-        "id": "12520",
-        "name": "Xavier Restrepo",
-        "pos": "WR",
-        "nfl": "TEN",
-        "age": 24,
+        "id": "12469",
+        "name": "Dylan Sampson",
+        "pos": "RB",
+        "nfl": "CLE",
+        "age": 22,
         "injury": null,
         "injury_part": null,
-        "depth": 3,
-        "proj": 4.85,
-        "adds": 0,
-        "value": 5,
-        "ecr": 329.5
+        "depth": 2,
+        "proj": 8.12,
+        "adds": 9220,
+        "value": 219,
+        "ecr": 164.7
       },
       {
-        "id": "11625",
-        "name": "Adonai Mitchell",
-        "pos": "WR",
-        "nfl": "NYJ",
-        "age": 24,
+        "id": "13287",
+        "name": "Jeremiyah Love",
+        "pos": "RB",
+        "nfl": "ARI",
+        "age": 21,
         "injury": null,
         "injury_part": null,
-        "depth": 3,
-        "proj": 6.3,
-        "adds": 0,
-        "value": 762,
-        "ecr": 111.6
+        "depth": 1,
+        "proj": 10.31,
+        "adds": 32320,
+        "value": 5932,
+        "ecr": 24.3
       },
       {
         "id": "5995",
@@ -478,7 +464,7 @@
         "injury_part": null,
         "depth": 2,
         "proj": 10.39,
-        "adds": 161721,
+        "adds": 160389,
         "value": 20,
         "ecr": 266
       }
@@ -526,7 +512,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": 4.72,
-      "adds": 3878,
+      "adds": 0,
       "value": 567,
       "ecr": 124.2
     },
@@ -554,7 +540,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 6.44,
-      "adds": 16032,
+      "adds": 14692,
       "value": 202,
       "ecr": 168.2
     },
@@ -578,10 +564,10 @@
       "pos": "WR",
       "nfl": "JAX",
       "age": 23,
-      "injury": "Questionable",
-      "injury_part": "Head",
+      "injury": null,
+      "injury_part": null,
       "depth": 4,
-      "proj": 3.21,
+      "proj": 3.24,
       "adds": 0,
       "value": 198,
       "ecr": 169
@@ -595,8 +581,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 5.75,
-      "adds": 5166,
+      "proj": 5.81,
+      "adds": 5256,
       "value": 178,
       "ecr": 173.6
     },
@@ -637,7 +623,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.25,
+      "proj": 3.21,
       "adds": 0,
       "value": 143,
       "ecr": 182.8
@@ -651,7 +637,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 4.55,
+      "proj": 4.58,
       "adds": 0,
       "value": 138,
       "ecr": 184.4
@@ -735,7 +721,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 5,
-      "proj": 2.18,
+      "proj": 2.12,
       "adds": 0,
       "value": 92,
       "ecr": 201.5
@@ -763,7 +749,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.67,
+      "proj": 4.55,
       "adds": 0,
       "value": 89,
       "ecr": 203
@@ -777,7 +763,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.42,
+      "proj": 3.2,
       "adds": 0,
       "value": 87,
       "ecr": 203.8
@@ -790,7 +776,7 @@
       "age": 29,
       "injury": null,
       "injury_part": null,
-      "depth": 3,
+      "depth": 2,
       "proj": null,
       "adds": 0,
       "value": 86,
@@ -833,7 +819,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 4,
-      "proj": 0.84,
+      "proj": 0.86,
       "adds": 0,
       "value": 70,
       "ecr": 213.4
@@ -848,7 +834,7 @@
       "injury_part": null,
       "depth": 4,
       "proj": 0.2,
-      "adds": 3885,
+      "adds": 4200,
       "value": 64,
       "ecr": 217
     },
@@ -861,7 +847,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 5.66,
+      "proj": 5.63,
       "adds": 0,
       "value": 64,
       "ecr": 216.8
@@ -875,7 +861,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 1.56,
+      "proj": 1.58,
       "adds": 0,
       "value": 61,
       "ecr": 218.8
@@ -889,7 +875,7 @@
       "injury": "Questionable",
       "injury_part": "Knee - MCL",
       "depth": 1,
-      "proj": 13.7,
+      "proj": 13.85,
       "adds": 0,
       "value": 60,
       "ecr": 219.8
@@ -903,7 +889,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 4.3,
+      "proj": 4.36,
       "adds": 0,
       "value": 57,
       "ecr": 221.7
@@ -945,8 +931,8 @@
       "injury": "Questionable",
       "injury_part": "Hip",
       "depth": 1,
-      "proj": 5.01,
-      "adds": 5910,
+      "proj": 4.67,
+      "adds": 4722,
       "value": 50,
       "ecr": 227.7
     },
@@ -959,7 +945,7 @@
       "injury": "Questionable",
       "injury_part": "Concussion",
       "depth": 2,
-      "proj": 0.72,
+      "proj": 0.7,
       "adds": 0,
       "value": 50,
       "ecr": 227.7
@@ -984,8 +970,8 @@
       "pos": "WR",
       "nfl": "NE",
       "age": 24,
-      "injury": null,
-      "injury_part": null,
+      "injury": "Questionable",
+      "injury_part": "Knee",
       "depth": 4,
       "proj": 2.43,
       "adds": 0,
@@ -1001,7 +987,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 3.85,
+      "proj": 3.92,
       "adds": 0,
       "value": 38,
       "ecr": 239
@@ -1015,8 +1001,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 17.7,
-      "adds": 30874,
+      "proj": 18.39,
+      "adds": 27395,
       "value": 9,
       "ecr": 302.7
     },
@@ -1030,7 +1016,7 @@
       "injury_part": null,
       "depth": 1,
       "proj": 14.97,
-      "adds": 60336,
+      "adds": 52425,
       "value": 15,
       "ecr": 278.3
     },
@@ -1043,7 +1029,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 14,
+      "proj": 14.17,
       "adds": 0,
       "value": 25,
       "ecr": 257.7
@@ -1057,7 +1043,7 @@
       "injury": "Questionable",
       "injury_part": "Chest",
       "depth": 1,
-      "proj": 13.56,
+      "proj": 13.57,
       "adds": 0,
       "value": 10,
       "ecr": 294.5
@@ -1071,8 +1057,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 10.7,
-      "adds": 7580,
+      "proj": 10.92,
+      "adds": 6208,
       "value": 6,
       "ecr": 318.5
     },
@@ -1085,8 +1071,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 8.64,
-      "adds": 5960,
+      "proj": 8.41,
+      "adds": 5256,
       "value": 3,
       "ecr": 341.5
     },
@@ -1113,8 +1099,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 4,
-      "proj": 6.14,
-      "adds": 52158,
+      "proj": 6.05,
+      "adds": 64548,
       "value": 2,
       "ecr": 363
     },
@@ -1141,8 +1127,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 1,
-      "proj": 5.78,
-      "adds": 28147,
+      "proj": 5.61,
+      "adds": 27503,
       "value": 2,
       "ecr": 362.5
     },
@@ -1155,8 +1141,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 5.64,
-      "adds": 14256,
+      "proj": 5.54,
+      "adds": 19488,
       "value": 2,
       "ecr": 368
     },
@@ -1189,6 +1175,20 @@
       "ecr": 356
     },
     {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "nfl": "TEN",
+      "age": 24,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": 4.84,
+      "adds": 0,
+      "value": 5,
+      "ecr": 329.5
+    },
+    {
       "id": "12482",
       "name": "Savion Williams",
       "pos": "WR",
@@ -1197,8 +1197,8 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.87,
-      "adds": 223286,
+      "proj": 4.76,
+      "adds": 192710,
       "value": 17,
       "ecr": 273
     },
@@ -1211,10 +1211,24 @@
       "injury": null,
       "injury_part": null,
       "depth": 3,
-      "proj": 4.78,
+      "proj": 4.73,
       "adds": 0,
       "value": 8,
       "ecr": 308
+    },
+    {
+      "id": "6918",
+      "name": "Salvon Ahmed",
+      "pos": "RB",
+      "nfl": "CHI",
+      "age": 28,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 4.54,
+      "adds": 0,
+      "value": 1,
+      "ecr": 395
     },
     {
       "id": "6039",
@@ -1225,7 +1239,7 @@
       "injury": null,
       "injury_part": null,
       "depth": 2,
-      "proj": 4.37,
+      "proj": 4.41,
       "adds": 0,
       "value": 11,
       "ecr": 291.5
@@ -1239,38 +1253,10 @@
       "injury": null,
       "injury_part": null,
       "depth": 5,
-      "proj": 4.35,
+      "proj": 4.3,
       "adds": 0,
       "value": 7,
       "ecr": 310.7
-    },
-    {
-      "id": "4033",
-      "name": "David Njoku",
-      "pos": "TE",
-      "nfl": "LAC",
-      "age": 30,
-      "injury": null,
-      "injury_part": null,
-      "depth": 1,
-      "proj": 4.24,
-      "adds": 0,
-      "value": 27,
-      "ecr": 254.4
-    },
-    {
-      "id": "4995",
-      "name": "Ian Thomas",
-      "pos": "TE",
-      "nfl": "LV",
-      "age": 30,
-      "injury": "Questionable",
-      "injury_part": "Concussion",
-      "depth": 2,
-      "proj": 4.24,
-      "adds": 0,
-      "value": null,
-      "ecr": null
     },
     {
       "id": "11729",
@@ -1281,10 +1267,24 @@
       "injury": "Questionable",
       "injury_part": "Ribs",
       "depth": 2,
-      "proj": 2.21,
-      "adds": 37198,
+      "proj": 2.19,
+      "adds": 107016,
       "value": 23,
       "ecr": 261
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "nfl": "DET",
+      "age": 27,
+      "injury": null,
+      "injury_part": null,
+      "depth": 3,
+      "proj": 1.39,
+      "adds": 82480,
+      "value": 11,
+      "ecr": 292.8
     },
     {
       "id": "13303",
@@ -1296,7 +1296,7 @@
       "injury_part": null,
       "depth": 2,
       "proj": null,
-      "adds": 33894,
+      "adds": 21573,
       "value": 15,
       "ecr": 279
     },
@@ -1310,9 +1310,23 @@
       "injury_part": null,
       "depth": null,
       "proj": null,
-      "adds": 12252,
+      "adds": 17794,
       "value": null,
       "ecr": null
+    },
+    {
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "nfl": "NE",
+      "age": 24,
+      "injury": null,
+      "injury_part": null,
+      "depth": 2,
+      "proj": 1.84,
+      "adds": 6054,
+      "value": 6,
+      "ecr": 315.3
     },
     {
       "id": "11762",
@@ -1324,13 +1338,13 @@
       "injury_part": null,
       "depth": 1,
       "proj": 4.22,
-      "adds": 5747,
+      "adds": 5530,
       "value": 5,
       "ecr": 321.5
     },
     {
-      "id": "96",
-      "name": "Aaron Rodgers",
+      "id": "289",
+      "name": "Drew Brees",
       "pos": "QB",
       "nfl": null,
       "age": 42,
@@ -1338,23 +1352,9 @@
       "injury_part": null,
       "depth": null,
       "proj": null,
-      "adds": 5420,
+      "adds": 4096,
       "value": null,
       "ecr": null
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "nfl": "DET",
-      "age": 27,
-      "injury": null,
-      "injury_part": null,
-      "depth": 3,
-      "proj": 1.4,
-      "adds": 4568,
-      "value": 11,
-      "ecr": 292.8
     }
   ],
   "market_date": "2026-12-25"
